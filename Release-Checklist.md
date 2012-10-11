@@ -17,7 +17,7 @@ How to do a ownCloud release of the mirall repo
  * Check if patches still apply
 * Upload to server
 * Re-download, check hashes (`md5sum` on Linux, `md5` on Mac)
-* Perform Smoketest (Install, check if it works or explodes)
+* Perform moke test (Install, check if it works or explodes, and if all version indicators are correct)
   * If all is good, tag build SHAs from step 1
 * Update [release page](http://owncloud.org/sync-clients/)
 * Take pride and celebrate!
