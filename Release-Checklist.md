@@ -6,12 +6,12 @@ How to do a ownCloud release of the mirall repo
  * mirall`git archive <sha> --prefix=mirall-<version>|bzip2 > ~/releases/mirall-<version>.bz2`
 * Build Windows packages
  * Ensure ocsync uses proper sha or tar ball
- * Ensure that the latest Qt is being used
+ * Ensure that the [latest Qt version](http://qt-project.org/downloads#qt-lib) is installed on the machine and picked up (configure output)
 * Build MacOS packages
  * Ensure ocsync uses proper sha or tar ball
- * Ensure that the latest Qt is being used
- * Sign package
-* Update OBS
+ * Ensure that the [latest Qt version](http://qt-project.org/downloads#qt-lib) is being used
+ * Sign package `$srcdir/admin/osx/sign_dmg.sh file.dmg <identity>`, result is in signed_file.dmg
+* Update OBS repository
  * Upload new sources
  * Check if patches still apply
 * Upload to server
