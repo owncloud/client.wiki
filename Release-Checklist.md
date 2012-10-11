@@ -13,9 +13,9 @@ How to do a ownCloud release of the mirall repo
  * Ensure that the [latest Qt version](http://qt-project.org/downloads#qt-lib) is being used
  * Sign package `$srcdir/admin/osx/sign_dmg.sh file.dmg <identity>`, result is in signed_file.dmg
 * Build Linux packages
- * Update OBS repository `isv:ownCloud:devel`
+ * Update [OBS repository](https://build.opensuse.org/project/show?project=isv%3AownCloud%3Adevel) `isv:ownCloud:devel`
  * Check if patches still apply
-* Upload to server
+* Upload to download server
 * Re-download, check hashes (`md5sum` on Linux, `md5` on Mac)
 * Perform moke test (Install, check if it works or explodes, and if all version indicators are correct)
   * If all is good, tag build SHAs from step 1
