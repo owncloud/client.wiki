@@ -2,7 +2,7 @@ How to do a ownCloud release of the mirall repo
 
 * Pick SHAs to build from (mirall, csync)
  * `git rev-parse master` returns SHA of current checkout
-* Create tarball
+* Create tar ball
  * csync `git archive <sha> --prefix=csync-<version>|bzip2 > ~/releases/csync-<version>.bz2`
  * mirall`git archive <sha> --prefix=mirall-<version>|bzip2 > ~/releases/mirall-<version>.bz2`
 * Build Windows packages
