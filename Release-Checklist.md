@@ -1,6 +1,7 @@
 How to do a ownCloud release of the mirall repo
 
 * Pick SHAs to build from (mirall, csync)
+ * `git rev-parse master` returns SHA of current checkout
 * Create tarball
  * csync `git archive <sha> --prefix=csync-<version>|bzip2 > ~/releases/csync-<version>.bz2`
  * mirall`git archive <sha> --prefix=mirall-<version>|bzip2 > ~/releases/mirall-<version>.bz2`
@@ -11,12 +12,12 @@ How to do a ownCloud release of the mirall repo
  * Ensure ocsync uses proper sha or tar ball
  * Ensure that the [latest Qt version](http://qt-project.org/downloads#qt-lib) is being used
  * Sign package `$srcdir/admin/osx/sign_dmg.sh file.dmg <identity>`, result is in signed_file.dmg
-* Update OBS repository
- * Upload new sources
+* Build Linux packages
+ * Update OBS repository `isv:ownCloud:devel`
  * Check if patches still apply
 * Upload to server
-* Re-download, check hashes
-* Smoketest
-* Tag build SHAs from step 1
+* Re-download, check hashes (`md5sum` on Linux, `md5` on Mac)
+* Perform Smoketest (Install, check if it works or explodes)
+  * If all is good, tag build SHAs from step 1
 * Update [release page](http://owncloud.org/sync-clients/)
 * Take pride and celebrate!
