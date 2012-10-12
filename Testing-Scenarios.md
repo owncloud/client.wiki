@@ -12,7 +12,7 @@ Use this as a guide to test releases in the beta phase. All tests should be desc
 <tr><th></th><th>Windows</th><th>Mac OS X</th><th>Linux</th></tr>
 <tr>
   <td>User app settings</td>
-  <td><tt>%LOCALAPPDATA%/ownCloud</tt></td>
+  <td><tt>%LOCALAPPDATA%\ownCloud</tt></td>
   <td><tt>~/Library/Application Support/ownCloud</tt></td>
   <td><tt>~/.local/share/data/ownCloud</tt></td>
 </tr>
