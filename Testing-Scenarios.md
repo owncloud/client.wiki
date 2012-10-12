@@ -20,7 +20,7 @@ Use this as a guide to test releases in the beta phase. All tests should be desc
   <td>System-wide app directory</td>
   <td><tt>%ProgramFiles(x86)%\ownCloud</tt></td>
   <td><tt>/Applications/ownCloud.app/Contents/Resources</tt></td>
-  <td><tt>/usr/bin (binary)</tt><tt>/etc/owncloud (settings)</tt></td>
+  <td><tt>/usr/bin (binary)</tt><br /><tt>/etc/owncloud (settings)</tt></td>
 </tr>
 <tr>
   <td>Default sync directory</td>
