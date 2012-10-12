@@ -1,4 +1,4 @@
-Add test here that are
+Add _manual_ test here that are
 * critical for the applications basic functionality
 * features that might easily regress, esp. bugs that you have fixed (add bug number)
 
