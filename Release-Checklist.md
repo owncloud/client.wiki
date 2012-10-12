@@ -1,6 +1,6 @@
 How to do a ownCloud release of the mirall repo
 
-* make sure to update `mirall/ChangeLog` (use `git log --online v<lastrelease>...master` if your memory fails you)
+* make sure to update `mirall/ChangeLog` (use `git log --format=oneline v<lastrelease>...master` if your memory fails you)
 * Pick SHAs to build from (mirall, csync)
  * `git rev-parse master` returns SHA of current checkout
 * Create tar ball
