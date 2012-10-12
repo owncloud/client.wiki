@@ -17,10 +17,10 @@ Use this as a guide to test releases in the beta phase. All tests can be perform
   <td><tt>~/.local/share/data/ownCloud</tt></td>
 </tr>
 <tr>
-  <td>System-wide app settings</td>
+  <td>System-wide app directory</td>
   <td><tt>%ProgramFiles(x86)%\ownCloud</tt></td>
   <td><tt>/Applications/ownCloud.app/Contents/Resources</tt></td>
-  <td><tt>/etc/owncloud</tt></td>
+  <td><tt>/usr/bin (binary) /etc/owncloud (settings)</tt></td>
 </tr>
 <tr>
   <td>Default sync directory</td>
@@ -29,11 +29,13 @@ Use this as a guide to test releases in the beta phase. All tests can be perform
   <td><tt>~/ownCloud</tt></td>
 </tr>
 </table>
+
 # Test classes
 
 ## Installer/Uninstaller
 * Install ownCloud
- * expected: files to be found in
+ * expected: files to be found in System-wide app directory.
+
 ## Syncing
 * User stopps syncing
  * Expected: Client stops syncing
