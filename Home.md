@@ -1,1 +1,2 @@
-Welcome to the mirall wiki!
+* [Release Checklist](Release Checklist)
+* [Testing Scenarios](Testing-Scenarios)
