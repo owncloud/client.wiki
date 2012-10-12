@@ -6,8 +6,15 @@ Use this as a guide to test releases in the beta phase. All tests can be perform
 
 # Installer/Uninstaller
 
+# Syncing
+* User stopps syncing
+ * Expected: Client stops syncing
+ * Error: Client crashes, Client stays in sync state (check with --logwindow output!)
+
 # Network-related
 * Network goes away
+ * Expected: Client recovers
+ * Error: Client crashes, client stays in error state
 
 # Crash Recovery
 * client crashes (kill -9, force end via task manager)
