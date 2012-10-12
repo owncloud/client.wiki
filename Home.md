@@ -1,2 +1,2 @@
-* [Release Checklist](Release Checklist)
-* [Testing Scenarios](Testing-Scenarios)
+* [Release Checklist](wiki/Release Checklist)
+* [Testing Scenarios](wiki/Testing-Scenarios)
