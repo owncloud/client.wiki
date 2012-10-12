@@ -1,5 +1,6 @@
 How to do a ownCloud release of the mirall repo
 
+* make sure to update `mirall/ChangeLog` (use `git log --online v<lastrelease>...master` if your memory fails you)
 * Pick SHAs to build from (mirall, csync)
  * `git rev-parse master` returns SHA of current checkout
 * Create tar ball
@@ -17,7 +18,7 @@ How to do a ownCloud release of the mirall repo
  * Check if patches still apply
 * Upload to download server
 * Re-download, check hashes (`md5sum` on Linux, `md5` on Mac)
-* Perform moke test (Install, check if it works or explodes, and if all version indicators are correct)
-  * If all is good, tag build SHAs from step 1
-* Update [release page](http://owncloud.org/sync-clients/)
+* Perform smoke test (Install, make sure it explode, and check if all version indicators are correct)
+  * If all is good, tag build SHAs from step 2
+* Update [release page](http://owncloud.org/sync-clients/) and update the [changelog page](http://owncloud.org/sync-clients/releases/) with the contents from step 1.
 * Take pride and celebrate!
