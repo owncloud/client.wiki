@@ -36,6 +36,10 @@ Use this as a guide to test releases in the beta phase. All tests should be desc
 * Install ownCloud
  * expected: files to be found in System-wide app directory.
 
+## Setup
+* Check if hostnames are accepted correctly by the input field
+* Check if self-signed certificates are being accepted
+
 ## Syncing
 * User stopps syncing
  * Expected: Client stops syncing
