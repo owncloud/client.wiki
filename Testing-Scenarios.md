@@ -67,3 +67,34 @@ Use this as a guide to test releases in the beta phase. All tests should be desc
 * Upgrade from previous client version (server stays the same)
 * Upgrade from previous server version (client stays the same)
 * Upgrade server and client
+
+## Credential Management
+The following test cases should be checked.
+
+### First startup
+This is the situation new users have: There is no former installation with credentials stored somewhere.
+* Check if the account has set credentials in the password storage which is Registry on Windows, Wallet system on Linux and the System Password storage on MacOS. Remove all ownCloud related entries there. Do that after ever test here.
+* Test if the user can connect to a http server  with correct credentials.
+* Test if the user can connect to a https server with correct credentials.
+* Test what happens if user connects with wrong user.
+* Test what happens if user connects with wrong password.
+* Test what happens if user presses "Cancel" without having connected.
+* Verify that user can not press "Finish" before a successful connection was established.
+
+### Update
+Test authentication after the user updated from a previous version. Basically repeat the tests from before but with existing credentials in the credential store.
+* Check if the client starts without asking for password on first start after update.
+
+### Password change, without URL change.
+Test the case that the user wants to change her password. For that, run the configuration dialog and just change the users password. For that, first change the password on the server using the web interface.
+* After the password change on the webinterface, check the client's reaction when it tries to connect with the old, now wrong credentials. Start the client with the wrong credentials.
+* Change the credentials on the server while the client is running. Check the reaction.
+* Test if the new password is accepted and appears in the credential store.
+* Test if the client connects to the server and starts syncing after user pressed "Finish".
+* Test if the old configuration remains unchanged after user pressed "Cancel".
+* Test if the proxy settings are the same as before after reconfiguration.
+* Go back in the configuration wizard and check if the password is still consistently used.
+* Test with a wrong password.
+
+### Password change, with URL change
+Repeat the tests above, but also with the url changing.
