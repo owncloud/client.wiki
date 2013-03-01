@@ -2,7 +2,7 @@
 
 Now that we got the big picture down and sketched out https://github.com/owncloud/mockups/blob/master/desktop/README.md, we need to decide how to split it up in small steps. What is feasible to do for the next release, how can we smoothly transition so it’s good for new users as well as existing ones, what do we prioritize?
 
-I’m not sure about the order of anything except step 1 (and even all the points in there are not set in stone), but I ordered them according to the priority I would set.
+I’m not set on the order of anything except step 1 (and even all the points in there are not set in stone), but I ordered them according to the priority I would set.
 
 
 ## Step 1: simple sync & unify settings
