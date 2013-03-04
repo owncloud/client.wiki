@@ -7,6 +7,7 @@ How to do a ownCloud release of the mirall repo
  * csync `git archive <revision> --prefix=ocsync-<version>/|bzip2 > ~/releases/ocsync-<version>.tar.bz2`
  * mirall`git archive <revision> --prefix=mirall-<version>/|bzip2 > ~/releases/mirall-<version>..tar.bz2`
  * (where `<revision>` is either a sha1 sum, a branch, a tag or other ref, see `gitrevisions (7)`.)
+* Upload the tarball to http://download.owncloud.com/download/ and announce it on the packaging mailing list packaging@owncloud.org
 * Build Windows packages
  * Ensure ocsync uses proper sha or tar ball
  * Ensure that the [latest Qt version](http://qt-project.org/downloads#qt-lib) is installed on the machine and picked up (configure output)
