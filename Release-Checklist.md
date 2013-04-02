@@ -19,9 +19,13 @@ How to do a ownCloud release of the mirall repo
  * Update [OBS repository](https://build.opensuse.org/project/show?project=isv%3AownCloud%3Adevel) `isv:ownCloud:devel`
  * Check if patches still apply
 * Upload to download server
+  * Windows binary package
+  * Mac binary package
+  * source tarballs
 * Re-download, check hashes (`md5sum` on Linux, `md5` on Mac)
 * Perform smoke test (Install, make sure it explode, and check if all version indicators are correct)
   * If all is good, tag build SHAs from step 2
 * Update [release page](http://owncloud.org/sync-clients/) and update the [changelog page](http://owncloud.org/sync-clients/releases/) with the contents from step 1.
 * Update ascii changelog on http://download.owncloud.com/download/changelog-client 
+* Create git tags in both mirall and ocsync.
 * Take pride and celebrate!
