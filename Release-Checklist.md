@@ -27,5 +27,6 @@ How to do a ownCloud release of the mirall repo
   * If all is good, tag build SHAs from step 2
 * Update [release page](http://owncloud.org/sync-clients/) and update the [changelog page](http://owncloud.org/sync-clients/releases/) with the contents from step 1.
 * Update ascii changelog on http://download.owncloud.com/download/changelog-client 
+* Keep the packaging mailinglist packaging@owncloud.org informed and announce the final sources.
 * Create git tags in both mirall and ocsync.
 * Take pride and celebrate!
