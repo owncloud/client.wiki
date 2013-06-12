@@ -18,7 +18,7 @@ How to do a ownCloud release of the mirall repo
 * Build Linux packages
  * Update [OBS repository](https://build.opensuse.org/project/show?project=isv%3AownCloud%3Adevel) `isv:ownCloud:devel`
  * Check if patches still apply
-* Upload to download server
+* Upload to download server download.owncloud.org
   * Windows binary package
   * Mac binary package
   * source tarballs
@@ -29,4 +29,5 @@ How to do a ownCloud release of the mirall repo
 * Update ascii changelog on http://download.owncloud.com/download/changelog-client 
 * Keep the packaging mailinglist packaging@owncloud.org informed and announce the final sources.
 * Create git tags in both mirall and ocsync.
+* Update the updater script ```clientupdater.php```
 * Take pride and celebrate!
