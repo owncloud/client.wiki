@@ -22,3 +22,8 @@ The best would be to do changes to the test file tree and consider them in the m
 
 ### Errors
 If errors happen, the logfiles should be saved and a bug report with good description and link to the logfiles should be created.
+
+### Todo
+- Script support to monitor the file trees, manually or by cron.
+- Other tests, such as syncing one server to multiple clients.
+- Time measurements.
