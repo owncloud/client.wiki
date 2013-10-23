@@ -5,7 +5,7 @@ ETags are a file meta data which the server maintains for every file and every d
 ## ETag Uniqueness
 It is unique for every file or directory. The generation of the ETag should have enough entropy that collision do not happen in practise.
 
-As a result for a user there are never two files with the same ETag existing.
+As a result for a user there are never two files with the same ETag existing. (Unless the two files have the same contents (and mtime), in which case they may have the same ETag)
 
 ## ETag Change
 
