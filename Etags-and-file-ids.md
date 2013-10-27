@@ -11,7 +11,9 @@ As a result for a user there are never two files with the same ETag existing. (U
 
 ETags only change if the content or metadata of an individual file changes. ETag of a directory changes if a file somewhere underneath the directory changes, that means that every change of a file somewhere in the tree propagates up to the root directory and changes the ETag of every parent directory. That includes the ETag of the root directory.
 
-An ETag does not change if the file is moved on the server. 
+The ETag of the file does not change if the file is moved on the server. However, the directories it is moved from and to (and all their parent directories) change their ETag.
+
+The ETag change needs to recursively propagate an ETag change of the parent directories because this is the way a syncing client can detect in which directory something has changed server-side. Otherwise the syncing client would need to look into each and every directory.
 
 It is extremely important that ETags **must not** change on adminstrative tasks such as file cache rescanning.
 
@@ -40,3 +42,6 @@ As for ETags it is important that the file ID does not change during administrat
 
 The file ID of a shared file is the same as the one of the original file.
 
+## ETags vs File IDs
+An ETag identifies the content of a file.
+A File ID identifies the file itself.
