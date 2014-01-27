@@ -1,3 +1,4 @@
 * [Release Checklist](wiki/Release Checklist) - Things to do prior to a release
 * [Testing Scenarios](wiki/Testing-Scenarios) - Things to keep a close eye on during beta phase
 * [ETags and File IDs] (wiki/Etags-and-file-ids) - About ETags and File ID's on ownCloud. Must read for all developers.
+* [Capabilites API] (wiki/CapabilitiesAPI) - Server Capabilities
