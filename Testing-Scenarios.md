@@ -45,10 +45,30 @@ Use this as a guide to test releases in the beta phase. All tests should be desc
  * Expected: Client stops syncing
  * Error: Client crashes, Client stays in sync state (check with --logwindow output!)
 
+## Test resuming of uploads
+
+* Add a big files locally (100Mb or more) and look at the server logs: it should start sending chunks
+* Kill the client while syncing.
+* Restart the client:  it should resume from the last sent chunk, and stop when all the chunk are transfered (observe that on the server log)
+* Do the same but instead of killing the client, shut the server off or turn off the network
+
+## Test resuming download
+
+* Add a big file on the server
+* Look at the progress bar of the sync and kill the client when it is almost over
+* Restart the client
+   * The sync should resume from what it already downloaded.  
+   * Known bug:  the progress still show it has too download it full
+   * But after the remaining megabytes have been downloaded, the progress bar should jump to the end.
+
+
+
 ## Network-related
 * Network goes away
  * Expected: Client recovers
  * Error: Client crashes, client stays in error state
+* Network foes online again:
+ * Expected: the sync resumes
 
 ## Crash Recovery
 * client crashes (kill -9, force end via task manager)
