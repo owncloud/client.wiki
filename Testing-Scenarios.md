@@ -78,7 +78,7 @@ Use this as a guide to test releases in the beta phase. All tests should be desc
 * Network goes away
  * Expected: Client recovers
  * Error: Client crashes, client stays in error state
-* Network foes online again:
+* Network goes online again:
  * Expected: the sync resumes
 
 ## Crash Recovery
@@ -138,3 +138,10 @@ Repeat the tests above, but also with the url changing.
 * Enter the wrong password a couple of times: it must always ask for the password
 * Enter the right password:  It should do the sync and connect and not ask for the password anymore.
 
+## Multiples folders
+* Add multiples folder : Check that they sync properly
+* Remove a folder : There should not be crashes.
+
+## Activity log
+* Loog at the activity log.
+* Click or double click on items.  It should open the explorer with the file selected.
