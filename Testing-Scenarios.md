@@ -143,5 +143,5 @@ Repeat the tests above, but also with the url changing.
 * Remove a folder : There should not be crashes.
 
 ## Activity log
-* Loog at the activity log.
+* Look at the activity log.
 * Click or double click on items.  It should open the explorer with the file selected.
