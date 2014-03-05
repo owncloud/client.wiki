@@ -98,3 +98,12 @@ Test the case that the user wants to change her password. For that, run the conf
 
 ### Password change, with URL change
 Repeat the tests above, but also with the url changing.
+
+### Wrong password
+* Sing out. (from the menu in the systemtray)
+* Sign in:  It should ask for the password
+* Press cancel:  it should stay disconnected and not ask for the password
+* Sign in,  and enter the wrong password:  it should ask for the password again
+* Enter the wrong password a couple of times: it must always ask for the password
+* Enter the right password:  It should do the sync and connect and not ask for the password anymore.
+
