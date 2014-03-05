@@ -45,14 +45,14 @@ Use this as a guide to test releases in the beta phase. All tests should be desc
  * Expected: Client stops syncing
  * Error: Client crashes, Client stays in sync state (check with --logwindow output!)
 
-## Test resuming of uploads
+### Test resuming of uploads
 
 * Add a big files locally (100Mb or more) and look at the server logs: it should start sending chunks
 * Kill the client while syncing.
 * Restart the client:  it should resume from the last sent chunk, and stop when all the chunk are transfered (observe that on the server log)
 * Do the same but instead of killing the client, shut the server off or turn off the network
 
-## Test resuming download
+### Test resuming download
 
 * Add a big file on the server
 * Look at the progress bar of the sync and kill the client when it is almost over
@@ -61,6 +61,17 @@ Use this as a guide to test releases in the beta phase. All tests should be desc
    * Known bug:  the progress still show it has too download it full
    * But after the remaining megabytes have been downloaded, the progress bar should jump to the end.
 
+### Test shared folder
+
+* Have a read only Shared/ folder
+* Adding a file there should cause an error.  The error should be blacklisted after a few sync.
+* Editing a file should cause an error saying that a conflict file has been created and the original file restored.  Verify it worked
+* Removing a file should restore the file
+* Renaming a file should restore the original, and show an error for the new one.
+* Rename Shared/  to something else : Syncing should move Shared/ back
+* Move a subfolder of Shared outside of Shared :  The original files should be restores at their original location,   and the new directory uploaded to the server
+* Remove a subfolder : The original files hsould be restored
+ 
 
 
 ## Network-related
