@@ -138,6 +138,13 @@ Repeat the tests above, but also with the url changing.
 * Enter the wrong password a couple of times: it must always ask for the password
 * Enter the right password:  It should do the sync and connect and not ask for the password anymore.
 
+### Shiboleth
+* Change the account to use an account on the shibboleth test server
+* Connect and start a sync.
+* Try sign in / sign out
+* Try wrong password,  try closing the shibboleth window without loggin in.
+* Try loggin with a different user. This should not be allowed
+
 ## Multiples folders
 * Add multiples folder : Check that they sync properly
 * Remove a folder : There should not be crashes.
