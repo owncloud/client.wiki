@@ -1,7 +1,7 @@
-# UI
+## UI
 * Advanced Linux Systray support (Background: http://blog.martin-graesslin.com/blog/2014/03/system-tray-in-plasma-next/)
 
-# Networking & SSL
+## Networking & SSL
 * Fixed throttling in QNAM (https://bugreports.qt-project.org/browse/QTBUG-15065)
 * NTLM improvements (https://codereview.qt-project.org/#change,68824)
 * Implement QCryptographicHash in terms of OpenSSL/native SSL stacks (FIPS requirement)
