@@ -4,3 +4,6 @@
 * NTLM improvements (https://codereview.qt-project.org/#change,68824)
 * Implement QCryptographicHash in terms of OpenSSL/native SSL stacks (FIPS requirement)
 * Implement FIPS mode (FIPS requirement)
+* OSCP (Stapling) support
+* Caching and fatching intermediate certificates
+* Accessing socket errors from QNAM.
