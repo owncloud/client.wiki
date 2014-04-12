@@ -9,3 +9,5 @@
 * OSCP (Stapling) support
 * Caching and fatching intermediate certificates
 * Accessing SSL socket errors from QNAM.
+* Certificate pinning
+* HSTS
