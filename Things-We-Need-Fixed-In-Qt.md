@@ -7,7 +7,7 @@
 * Implement QCryptographicHash in terms of OpenSSL/native SSL stacks (FIPS requirement)
 * Implement FIPS mode (FIPS requirement)
 * OCSP (Stapling) support (RFC 6960)
-* Caching and fatching intermediate certificates
+* Caching and fetching intermediate certificates
 * Accessing SSL socket errors from QNAM.
 * Certificate pinning
 * HSTS
