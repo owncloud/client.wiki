@@ -21,7 +21,7 @@ The classes that contribute to state changes are:
 * `ConnectionValidator`: Keep `SignedOut` or set `Disconnected` if authentication fails. Set `Disconnected` if `status.php` could not be found in the first place. When in disconnected state, runs every 32 seconds and attempt to connect when the network is available again.
 * `Folder`: Switch to `Disconnected` if E-Tag request fails
 * `AbstractNetworkJob`: Switch to `InvalidCredentials` state if the credentials are invalid and they job needs to run authenticated.
-* `QuotaInfo`: Switch associated Account to `Disconnected` in failure, makes sure it's `Connected` on success.
+* `QuotaInfo`: Switch associated Account to `Disconnected` in failure.
 
 ## Network Jobs
 
