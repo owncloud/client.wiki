@@ -18,7 +18,7 @@ In the future, some of these functions could further be divided into separate cl
 The classes that contribute to state changes are:
 
 * `Application`: Set `Signed Out` on explicit sign out. When the credentials have been fetched, but have not been provided, set `SignedOut`, if they are wrong (set to `InvalidCredentials`), set to `Disconnected` and try again.
-* `ConnectionValidator`: Keep `SignedOut` or set `Disconnected` if authentication fails. Set `Disconnected` if `status.php` could not be found in the first place.
+* `ConnectionValidator`: Keep `SignedOut` or set `Disconnected` if authentication fails. Set `Disconnected` if `status.php` could not be found in the first place. When in disconnected state, runs every 32 seconds and attempt to connect when the network is available again.
 * `Folder`: Switch to `Disconnected` if E-Tag request fails
 * `AbstractNetworkJob`: Switch to `InvalidCredentials` state if the credentials are invalid and they job needs to run authenticated.
 * `QuotaInfo`: Switch associated Account to `Disconnected` in failure, makes sure it's `Connected` on success.
