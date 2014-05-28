@@ -6,12 +6,12 @@ The key is the `Account` class, which represents an account. Currently, only a s
 * Holding the current state
 * Holding the current URL
 * Holding the credentials (currently: HTTP Basic, Shibboleth, Dummy)
-* Holding a `QAbstractNetworkManager` instance (with convenience methods to create `QNetworkReply`s.
+* Holding a `MirallAccessManager` instance (with convenience methods to create `QNetworkReply`s.
 * Access the current quota info
 
 In the future, some of these functions could further be divided into separate classes.
 
-*Note:* The `Account` constructor expects an `SSLErrorHandler`. This is because it creates and holds a `QAbstractNetworkManager` that could throw SSL errors.
+*Note:* The `Account` constructor expects an `SSLErrorHandler`. This is because it creates and holds a `MirallAccessManager` that could throw SSL errors.
 
 ### State handling
 
