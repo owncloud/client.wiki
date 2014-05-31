@@ -1,6 +1,7 @@
-How to do a ownCloud release of the mirall repo
+How to do a ownCloud release of the mirall repo:
 
-* [ ] Make sure to update `mirall/ChangeLog` (use `git log --format=oneline v<lastrelease>...master` if your memory fails you)
+* [ ] Make sure to update `mirall/ChangeLog` 
+ * use `git log --format=oneline v<lastrelease>...master` if your memory fails you
 * [ ] Pick SHAs to build from (mirall) (automated by `mirall-source` jenkins job)
  * `git rev-parse master` returns SHA of current checkout
 * [ ] Create tar ball (automated by `mirall-source` jenkins job)
@@ -20,7 +21,6 @@ How to do a ownCloud release of the mirall repo
   * Windows binary package
   * Mac binary package
   * source tarballs
-* [ ] Sign package
 * [ ] Re-download, check signature.
 * [ ] Perform smoke test (Install, make sure it does not explode, and check if all version indicators are correct)
   * If all is good, tag build SHAs from step 2
