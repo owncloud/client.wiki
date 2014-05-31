@@ -1,12 +1,11 @@
-How to do a ownCloud release of the mirall repo:
+Copy below text into a task and tick the items:
 
- * Ensure that the [latest Qt version](http://qt-project.org/downloads#qt-lib) is installed on the machine and picked up (configure output)
-
+```
 Release-1 Week:
 * Ensure up-to-date dependencies (e.g. [latest Qt version](http://qt-project.org/downloads#qt-lib) is installed on the machine and picked up (configure output)
+* Test nightly to check for regressions with upstream
 
 On Release Day:
-
 * [ ] Make sure to update `mirall/ChangeLog` 
  * use `git log --format=oneline v<lastrelease>...master` if your memory fails you
 * [ ] Pick SHAs to build from (mirall) (automated by `mirall-source` jenkins job)
@@ -34,4 +33,5 @@ On Release Day:
 * [ ] Keep the packaging mailinglist packaging@owncloud.org informed and announce the final sources.
 * [ ] Create git tags in mirall.
 * [ ] Update the updater script ```clientupdater.php```
-* Take pride and celebrate!
+* [ ] Take pride and celebrate!
+```
