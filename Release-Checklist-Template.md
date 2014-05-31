@@ -2,8 +2,8 @@ Copy below text into a task and tick the items:
 
 ```
 Release-1 Week:
-* Ensure up-to-date dependencies (e.g. [latest Qt version](http://qt-project.org/downloads#qt-lib) is installed on the machine and picked up (configure output)
-* Test nightly to check for regressions with upstream
+* [ ] Ensure up-to-date dependencies (e.g. [latest Qt version](http://qt-project.org/downloads#qt-lib) is installed on the machine and picked up (configure output)
+* [ ] Test nightly to check for regressions with upstream
 
 On Release Day:
 * [ ] Make sure to update `mirall/ChangeLog` 
