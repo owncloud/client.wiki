@@ -1,5 +1,12 @@
 How to do a ownCloud release of the mirall repo:
 
+ * Ensure that the [latest Qt version](http://qt-project.org/downloads#qt-lib) is installed on the machine and picked up (configure output)
+
+Release-1 Week:
+* Ensure up-to-date dependencies (e.g. [latest Qt version](http://qt-project.org/downloads#qt-lib) is installed on the machine and picked up (configure output)
+
+On Release Day:
+
 * [ ] Make sure to update `mirall/ChangeLog` 
  * use `git log --format=oneline v<lastrelease>...master` if your memory fails you
 * [ ] Pick SHAs to build from (mirall) (automated by `mirall-source` jenkins job)
@@ -10,12 +17,10 @@ How to do a ownCloud release of the mirall repo:
  * (where `<revision>` is either a sha1 sum, a branch, a tag or other ref, see `gitrevisions (7)`.)
 * [ ] Upload the tarball to http://download.owncloud.com/download/ and announce it on the packaging mailing list packaging@owncloud.org
 * [ ] Build Windows packages
- * Ensure that the [latest Qt version](http://qt-project.org/downloads#qt-lib) is installed on the machine and picked up (configure output)
 * [ ] Build Mac OS X packages
- * Ensure that the [latest Qt version](http://qt-project.org/downloads#qt-lib) is being used
- * Sign package `$srcdir/admin/osx/sign_dmg.sh file.dmg <identity>`, result is in signed_file.dmg
+ * Sign package `$srcdir/admin/osx/sign_dmg.sh file.dmg <identity>`, result is in signed_file.dmg (automated now)
 * [ ] Build Linux packages
- * Update [OBS repository](https://build.opensuse.org/project/show?project=isv%3AownCloud%3Adesktop) `isv:ownCloud:desktop` (from `isv:ownCloud:community:testing`)
+ * Update [OBS repository](https://build.opensuse.org/project/show?project=isv%3AownCloud%3Adesktop) `isv:ownCloud:desktop` (or `isv:ownCloud:community:testing` for RC/Beta)
  * Check if patches still apply
 * [ ] Upload to download server download.owncloud.org
   * Windows binary package
