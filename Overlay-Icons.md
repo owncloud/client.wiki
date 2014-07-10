@@ -25,8 +25,9 @@ The following protocol is defined:
 where statusString is one of 
 * NOP: Folder either does not exist or nothing is to be displayed 
        because the client is offline for example.
-*  NONE:      the file or folder status is "NONE", should not happen
-*  NEED_SYNC: The file or folder is new and needs to be synced
+*  NONE:      The file or folder status is "NONE", should not happen
+*  SYNC:      The file or folder is modified and needs to be synced
+*  NEW:       The file is new and not yet synced
 *  IGNORE:    The file or folder is ignored
 *  OK:        The file or folder is properly synced
 *  ERROR:     There is a sync error
