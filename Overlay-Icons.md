@@ -31,7 +31,9 @@ where statusString is one of
 *  IGNORE:    The file or folder is ignored
 *  OK:        The file or folder is properly synced
 *  ERROR:     There is a sync error
-*  SHARED:    The file is shared.
+
+If the file is shared with the user, the status string is appended by a "+SWM" for **S**hared **W**ith **M**e.
+
 
 Apart from these Shell-to-Mirall initiated messages, there are some messages Mirall can broadcast one way to the shells:
 
