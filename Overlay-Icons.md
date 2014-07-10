@@ -32,7 +32,7 @@ where statusString is one of
 *  OK:        The file or folder is properly synced
 *  ERROR:     There is a sync error
 
-If the file is shared with the user, the status string is appended by a "+SWM" for **S**hared **W**ith **M**e.
+If the file is shared with the user, the status string is appended by a "+SWM" for Shared With Me.
 
 
 Apart from these Shell-to-Mirall initiated messages, there are some messages Mirall can broadcast one way to the shells:
