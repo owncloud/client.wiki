@@ -152,3 +152,9 @@ Repeat the tests above, but also with the url changing.
 ## Activity log
 * Look at the activity log.
 * Click or double click on items.  It should open the explorer with the file selected.
+
+## Windows Office Files
+* Save an office file under windows into the sync dir. Keep the file open in the office app. Every time the file is saved in the office app, the file should be synced.
+
+## Big File modified during Upsync
+* Put a big file into the sync dir. While it is synced up, change it. The client should realize the change, stop syncing and redo it later.
