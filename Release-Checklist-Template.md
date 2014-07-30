@@ -4,6 +4,7 @@ Copy below text into a task and tick the items:
 Release-1 Week:
 * [ ] Ensure up-to-date dependencies (e.g. [latest Qt version](http://qt-project.org/downloads#qt-lib) is installed on the machine and picked up (configure output)
 * [ ] Test nightly to check for regressions with upstream
+* [ ] Build branded clients and smoke test one or two branded clients (especially with predefined url)
 * [ ] Build a test release with all the libs you want to ship, and upload the windows version to virustotal.com
   * Contact AV vendors whom's engine reports a virus
 
