@@ -7,6 +7,7 @@ Release-1 Week:
 * [ ] Build branded clients and smoke test one or two branded clients (especially with predefined url)
 * [ ] Build a test release with all the libs you want to ship, and upload the windows version to virustotal.com
   * Contact AV vendors whom's engine reports a virus
+* [ ] Documentation should be online before the release http://doc.owncloud.org/desktop/1.X/
 
 On Release Day:
 * [ ] Make sure to update `mirall/ChangeLog` 
