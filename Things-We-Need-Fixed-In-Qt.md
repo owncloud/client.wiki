@@ -3,7 +3,7 @@
 
 ## Networking & SSL
 * Fixed throttling in QNAM (https://bugreports.qt-project.org/browse/QTBUG-15065)
-* NTLM (HTTP proxy) improvements (https://codereview.qt-project.org/#change,68824)
+* NTLM (HTTP proxy) improvements (https://codereview.qt-project.org/#change,68824) -- should be fixed in 5.3.2
 * Implement QCryptographicHash in terms of OpenSSL/native SSL stacks (FIPS requirement)
 * Implement FIPS mode (FIPS requirement)
 * OCSP (Stapling) support (RFC 6960)
