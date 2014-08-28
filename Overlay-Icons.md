@@ -47,11 +47,10 @@ Apart from these Shell-to-Mirall initiated messages, there are some messages Mir
 4. Propagate Job finished: The propagation (ie. upload, download etc) 
    of a specific file is finished.
 
-   Mirall sends: ```BROADCAST:<OK|ERROR>:<filename>``` 
+   Mirall sends: ```STATUS:<OK|ERROR|SYNC>:<filename>``` 
 
    to indicate the jobs result as ok or error.
 
 FIXMEs:
-- Unify message format, ie. BROADCAST keyword yes/no
 - The shared status must be and additional flag, that means: The file
   has a sync state AND a share state.
