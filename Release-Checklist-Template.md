@@ -8,6 +8,7 @@ Release-1 Week:
 * [ ] Build a test release with all the libs you want to ship, and upload the windows version to virustotal.com
   * Contact AV vendors whom's engine reports a virus
 * [ ] Documentation should be online before the release http://doc.owncloud.org/desktop/1.X/
+* [ ] QA goes over https://github.com/owncloud/mirall/wiki/Testing-Scenarios
 
 On Release Day:
 * [ ] Make sure to update `mirall/ChangeLog` 
