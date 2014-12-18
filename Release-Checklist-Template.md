@@ -27,6 +27,7 @@ On Release Day:
 * [ ] Build Linux packages
  * Update [OBS repository](https://build.opensuse.org/project/show?project=isv%3AownCloud%3Adesktop) `isv:ownCloud:desktop` (or `isv:ownCloud:community:testing` for RC/Beta)
  * Check if patches still apply
+* [ ] Trigger rebuild of the branding packages, best by pinging juergen that a new tarball is available.
 * [ ] Check if all packages are on download.owncloud.com/desktop/stable
   * Windows binary package
   * Mac binary package
