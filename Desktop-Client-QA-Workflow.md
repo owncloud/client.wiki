@@ -29,7 +29,7 @@ The scripts can be run manually on the developers machine on Linux, but not (yet
 *State:* The tx.pl scripts are part of the continous integration server. They run on every checkin.
 
 ### Smashbox 
-There is a test suite called (smashbox)[http://github.com/cernbox/smashbox] which performs a whole variety of tests between server and multiple clients. 
+There is a test suite called [smashbox](http://github.com/cernbox/smashbox) which performs a whole variety of tests between server and multiple clients. 
 
 It would be great if this test suite could run on a regular basis or even as part of the CI process, depending on the time that is needed to run the whole suite. Some reporting would be great.
 
