@@ -38,7 +38,7 @@ It would be great if this test suite could run on a regular basis or even as par
 ### Performance Tests
 Performance tests should be done on a regular base to be able to detect changes in one or the other direction. Only performance improvements should be accepted. For that, maybe every night a defined set of data should be uploaded from one client to a server and synced down to another client. The server can be on the same machine as the clients which minimizes network latency problems.
 
-From the server's access_log logfile timing information can be computed, as the access_log contains proper time stamps and also can log the server processing time of a request, see http://www.ducea.com/2008/02/06/apache-logs-how-long-does-it-take-to-serve-a-request/ . Some characteristic duration values should be stored to be able to compare it with every run to be able to detect a tendency.
+From the server's `access_log` logfile timing information can be computed, as the `access_log` contains proper time stamps and also can [log the server processing time of a request](http://www.ducea.com/2008/02/06/apache-logs-how-long-does-it-take-to-serve-a-request/). Some characteristic duration values should be stored to be able to compare it with every run to be able to detect a tendency.
 
 To create and handle a reproduceable, potentially huge file tree, we created a script set called **dav torture**. It can be found [here](http://github.com/owncloud/administration/davtorture) and is described in a [blog entry](https://dragotin.wordpress.com/2013/09/27/dav-torture/).
 
