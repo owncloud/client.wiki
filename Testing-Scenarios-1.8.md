@@ -5,6 +5,15 @@ Most stuff should be verified over all supported platforms by default.
 
 Those should be tested in addition to the normal tests: https://github.com/owncloud/client/wiki/Testing-Scenarios
 
+### Increased parallelism
+1.8 has much more parallelism. MKCOL, MOVE and DELETE are now done in parallel, even between different directories. Chunks of a single file are now sent in parallel.
+
+Test should include:
+* create a lot of directories with only one small file in each. And verify that MKCOL and uploads are done in parallel.
+
+### bandwidth limiting
+The implementation of bandwith limiting was changed. We should verify it still works.
+
 ### Uploads from Client to server
 Quite some details in the way how we upload files changed, ie. the chunk size changes and uploads of chunks happen in parallel.
 
