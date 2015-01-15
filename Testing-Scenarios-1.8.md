@@ -6,7 +6,7 @@ Most stuff should be verified over all supported platforms by default.
 Quite some details in the way how we upload files changed, ie. the chunk size changes and uploads of chunks happen in parallel.
 
 Tests should include: 
-* Uploads of files with size <5MB (smaller than new chunk size), exact 5MiB, between 5 and 10MiB, exact 10MiB, between 10 and20 MiB, exact 20MiB and larger than 20MiB
+* Uploads of files with size <5MiB (smaller than new chunk size), exact 5MiB, between 5 and 10MiB, exact 10MiB, between 10 and20 MiB, exact 20MiB and larger than 20MiB
 * Interrupt of big file upload
 
 ### Sharing via File Manager
