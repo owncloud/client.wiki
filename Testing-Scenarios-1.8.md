@@ -22,3 +22,10 @@ From 1.8 on, the default is not longer to sync all files from the ownCloud serve
 Tests should include:
 * Check if correct selective syncing is set up.
 
+
+### Direct Download feature
+With owncloud 8 and mirall 1.8, for some external backend, there is a feature to have direct download.
+Test should include:
+* Check that direct download really happen when it should (when configured on the server)
+* Even if the URL is redirecting
+* And if there is an error because the URL is not accessible, that we retry using normal download feature.
