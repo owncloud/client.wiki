@@ -20,9 +20,12 @@ Tests should include:
 * Check with Windows Explorer, MacOSX Finder and Nautilus on Linux.
 
 ### Selective Sync on Account Setup
+The size should now appear in the selective sync dialog showing the size of the folders.  The account setup wizard also contains the size that is going to be downloaded.
+
 From 1.8 on, the default is not longer to sync all files from the ownCloud server, but...
 
 Tests should include:
+* Check that the sizes are shown and accurate.
 * Check if correct selective syncing is set up.
 
 
