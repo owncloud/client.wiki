@@ -1,6 +1,9 @@
+
 This page describes changes that happened between 1.7.x and 1.8 in the desktop sync client. It's here to help to plan testing and write testplans.
 
 Most stuff should be verified over all supported platforms by default.
+
+Those should be tested in addition to the normal tests: https://github.com/owncloud/client/wiki/Testing-Scenarios
 
 ### Uploads from Client to server
 Quite some details in the way how we upload files changed, ie. the chunk size changes and uploads of chunks happen in parallel.
