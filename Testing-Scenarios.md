@@ -1,5 +1,10 @@
 # Introduction
 
+This page describes general testing required basically for each client release. 
+
+For individual client releases, there are more specific test plans:
+* ownCloud Client 1.8: [1.8 Testplan](https://github.com/owncloud/client/wiki/Testing-Scenarios-1.8)
+
 Add _manual_ test here that are
 * critical for the applications basic functionality
 * features that might easily regress, esp. bugs that you have fixed (add bug number)
