@@ -117,6 +117,7 @@ This is the situation new users have: There is no former installation with crede
 * Test what happens if user connects with wrong password.
 * Test what happens if user presses "Cancel" without having connected.
 * Verify that user can not press "Finish" before a successful connection was established.
+* Verify that if we bo back and enter different URL everything works correctly
 
 ### Update
 Test authentication after the user updated from a previous version. Basically repeat the tests from before but with existing credentials in the credential store.
