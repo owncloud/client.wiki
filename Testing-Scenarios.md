@@ -47,9 +47,17 @@ Use this as a guide to test releases in the beta phase. All tests should be desc
 * Check if self-signed certificates are being accepted
 
 ## Syncing
-* User stopps syncing
- * Expected: Client stops syncing
- * Error: Client crashes, Client stays in sync state (check with --logwindow output!)
+
+### User stop syncinx.
+Expected: Client stops syncing
+Error: Client crashes, Client stays in sync state (check with --logwindow 
+
+* Stop syncing while doing local discovery
+* Stop syncing while doing remote discovery
+* stop syncing while uploading a file
+* stop syncing while downloading a file
+* stop syncing while deleting files
+* stop syncing while renaming files
 
 ### Test resuming of uploads
 
@@ -66,6 +74,14 @@ Use this as a guide to test releases in the beta phase. All tests should be desc
    * The sync should resume from what it already downloaded.  
    * Known bug:  the progress still show it has too download it full
    * But after the remaining megabytes have been downloaded, the progress bar should jump to the end.
+
+### Modifying files when the sync is running
+* Add a new directories full of files and let it sync.
+* While syncing, rename directory on the client.
+* After two sync, the directory fust have been renamed on the server and must not re-appear on the client, and all the files should be there.
+* Now do the same, but delete the directory instead of renaming
+* Do the same, but rename the directory on the server when syncing
+* The same but delete the directory on the server
 
 ### Test shared folder
 
