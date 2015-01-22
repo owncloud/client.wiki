@@ -11,9 +11,6 @@ Those should be tested in addition to the normal tests: https://github.com/owncl
 Test should include:
 * create a lot of directories with only one small file in each. And verify that MKCOL and uploads are done in parallel.
 
-### Parallel chunk upload
-This is for a single big file whose chunks are sent in parallel now. This feature is currently on hold (https://github.com/owncloud/client/issues/2724)
-
 ### New QNAM based updater ("Discovery" phase)
 This changes how the client is getting information about the directories from the server. This could influence a lot of things, e.g. when a file/directory has changed remotely or locally and gets re-uploaded/downloaded, if moves still works properly etc.
 https://github.com/owncloud/client/issues/2507 
@@ -27,6 +24,8 @@ Quite some details in the way how we upload files changed, ie. the chunk size ch
 Tests should include: 
 * Uploads of files with size <5MiB (smaller than new chunk size), exact 5MiB, between 5 and 10MiB, exact 10MiB, between 10 and20 MiB, exact 20MiB and larger than 20MiB
 * Interrupt of big file upload
+
+This feature is currently on hold (https://github.com/owncloud/client/issues/2724)
 
 ### Sharing via File Manager
 https://github.com/owncloud/client/issues/1444
