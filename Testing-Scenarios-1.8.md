@@ -23,6 +23,7 @@ Tests should include:
 
 ### Sharing via File Manager
 https://github.com/owncloud/client/issues/1444
+
 From 1.8 on there is a new context menu (right click) in the file managers for files and directories . If it is clicked while the sync client is running, a new Share Dialog opens that allows to share a file from desktop.
 
 Tests should include:
@@ -31,6 +32,7 @@ Tests should include:
 
 ### Selective Sync on Account Setup
 https://github.com/owncloud/client/issues/2580
+
 The size should now appear in the selective sync dialog showing the size of the folders.  The account setup wizard also contains the size that is going to be downloaded.
 
 From 1.8 on, the default is not longer to sync all files from the ownCloud server, but...
