@@ -49,7 +49,7 @@ Tests should include:
 
 
 ### Direct Download feature
-With owncloud 8 and mirall 1.8, for some external backend, there is a feature to have direct download.
+With owncloud 8.1 (or even later) and mirall 1.8, for some external backend, there is a feature to have direct download.
 Test should include:
 * Check that direct download really happen when it should (when configured on the server)
 * Even if the URL is redirecting
