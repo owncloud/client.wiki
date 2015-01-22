@@ -48,7 +48,8 @@ Use this as a guide to test releases in the beta phase. All tests should be desc
 
 ## Syncing
 
-### User stop syncinx.
+### User stop syncing
+(By pausing or logging out)
 Expected: Client stops syncing
 Error: Client crashes, Client stays in sync state (check with --logwindow 
 
