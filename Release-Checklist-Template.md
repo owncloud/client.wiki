@@ -10,15 +10,18 @@ Release-1 Week:
 * [ ] Documentation should be online before the release http://doc.owncloud.org/desktop/1.X/
 * [ ] QA goes over https://github.com/owncloud/mirall/wiki/Testing-Scenarios
 
+Day before Release:
+* [ ] Check the translations coming from transifex: All synchronized?
+* [ ] Run the tx.pl scripts on the final code tag
+* [ ] Run smashbox on the final code tag
+
 On Release Day:
-* [ ] Make sure to update `mirall/ChangeLog` 
+* [ ] Make sure to update `client/ChangeLog` 
  * use `git log --format=oneline v<lastrelease>...master` if your memory fails you
-* [ ] Pick SHAs to build from (mirall) (automated by `mirall-source` jenkins job)
+* [ ] Pick SHAs to build from (client) (automated by `ownCloud-client-source` jenkins job)
  * `git rev-parse master` returns SHA of current checkout
-* [ ] Create tar ball (automated by `mirall-source` jenkins job)
- * csync `git archive <revision> --prefix=ocsync-<version>/|bzip2 > ~/releases/ocsync-<version>.tar.bz2`
- * mirall`git archive <revision> --prefix=mirall-<version>/|bzip2 > ~/releases/mirall-<version>..tar.bz2`
- * (where `<revision>` is either a sha1 sum, a branch, a tag or other ref, see `gitrevisions (7)`.)
+* [ ] Double check VERSION.cmake: Check the version number settings and suffix (beta etc.) to be removed.
+* [ ] Create tar ball (automated by `ownCloud-client-source` jenkins job)
 * [ ] Copy the source tarball from the daily to the stable dir on download.o.o 
 * [ ] Announce the source tarball on the packaging mailing list packaging@owncloud.org
 * [ ] Build Windows packages
