@@ -162,7 +162,7 @@ Repeat the tests above, but also with the url changing.
 * Enter the wrong password a couple of times: it must always ask for the password
 * Enter the right password:  It should do the sync and connect and not ask for the password anymore.
 
-### Shiboleth
+### Shibboleth
 * Change the account to use an account on the shibboleth test server
 * Connect and start a sync.
 * Try sign in / sign out
@@ -182,3 +182,6 @@ Repeat the tests above, but also with the url changing.
 
 ## Big File modified during Upsync
 * Put a big file into the sync dir. While it is synced up, change it. The client should realize the change, stop syncing and redo it later.
+
+## Command Line Client
+* Check that no username/password is logged in cleartext during operation.
