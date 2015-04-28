@@ -1,6 +1,6 @@
-After having found a fix for bug #2425 we're in the situation that we need a patch on top of Qt to get this serious issue fixed for the users. 
+After having found a fix for bug https://github.com/owncloud/client/issues/2425 we're in the situation that we need a patch on top of Qt to get this serious issue fixed for the users. 
 
-The problem is that the list of distributions that we want to support mostly still ship Qt4 in the default installation, see #2558. And even if they ship Qt5, they do not have the patch that is needed to fix #2425 
+The problem is that the list of distributions that we want to support mostly still ship Qt4 in the default installation, see https://github.com/owncloud/client/issues/2558. And even if they ship Qt5, they do not have the patch that is needed to fix https://github.com/owncloud/client/issues/2425 
 
 This issue is to discuss the pros and cons of the possible solutions for this problem. Note that we have this problem only on Linux. On Windows and Mac, we build and ship our own Qt anyway. For Linux we try to be good citizens in terms of packages but that becomes hard slowly.
 
@@ -49,5 +49,4 @@ Please stand away from all forms of +1s here.
    * We need to maintain Qt4 build
    * We cannot use the recent Qt features  (Increased development burden)
    * We still to maintain the old neon stack if we want bandwith limiting.
-
 
