@@ -13,6 +13,8 @@ Release-1 Week:
 * [ ] Give a high level overview of the upcoming new features, changes etc.
 * [ ] Make sure to have `client/ChangeLog` updated
  * use `git log --format=oneline v<lastrelease>...master` if your memory fails you
+* [ ] Ensure marketing is aware and prepared for the release (social, .com website, cust. communications)
+* [ ] Inform GCX knows the next version is about 1 week out (gcx@owncloud.com)
 
 For all Betas and RCs:
 * [ ] Edit ```VERSION.cmake``` to set the suffix to beta1, beta2 etc.
@@ -28,6 +30,7 @@ Day before Release:
 * [ ] Run the tx.pl scripts on the final code tag
 * [ ] Run ```make test```
 * [ ] Run smashbox on the final code tag
+* [ ] Inform product management and marketing that we are 1 day out
 
 On Release Day:
 * [ ] Add last updates to Changelog in the client source repository.
@@ -56,5 +59,8 @@ On Release Day:
 * [ ] Keep the packaging mailinglist packaging@owncloud.org informed and announce the final sources.
 * [ ] Create git tags in github client repository.
 * [ ] Update the updater script ```clientupdater.php```
+* [ ] Send out Social (tweet, blog, other)
+* [ ] Send out customer communication (if any)
+* [ ] Inform GCX that the new version is released (gcx@owncloud.com)
 * [ ] Take pride and celebrate!
 ```
