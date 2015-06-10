@@ -119,9 +119,15 @@ Error: Client crashes, Client stays in sync state (check with --logwindow
  * Error: Conflict files get uploaded to server
 
 ## Upgrade (where applicable)
-* Upgrade from previous client version (server stays the same)
-* Upgrade from previous server version (client stays the same)
-* Upgrade server and client
+### Upgrade from Previous Client Version 
+
+For this test, the server stays the same.
+
+On Windows: Install the previous version of the client. Download the new installer and start it while the previous is running. It will ask if it should remove the older installation, test with both choices. Reboot after every update and see if the system start works fine.
+
+### Upgrade from previous server version
+
+For this, the client version is the one that should be tested and stays the same. Install on older server version, sync. After that, update the server and let it perform its update business. The client needs to handle that gracefully.
 
 ## Credential Management
 The following test cases should be checked.
