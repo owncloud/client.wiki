@@ -123,7 +123,8 @@ Error: Client crashes, Client stays in sync state (check with --logwindow
 
 For this test, the server stays the same.
 
-On Windows: Install the previous version of the client. Download the new installer and start it while the previous is running. It will ask if it should remove the older installation, test with both choices. Reboot after every update and see if the system start works fine.
+On Windows: Install the previous version of the client. Configure some acconts and folder and other settings. Download the new installer and start it while the previous is running. It will ask if it should remove the older installation, test with both choices. Reboot after every update and see if the system start works fine.
+Check that the settings and folder configuration are kept from one version to the next.
 
 ### Upgrade from previous server version
 
