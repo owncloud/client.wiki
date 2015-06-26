@@ -185,6 +185,11 @@ Repeat the tests above, but also with the url changing.
 * Look at the activity log.
 * Click or double click on items.  It should open the explorer with the file selected.
 
+## Quota
+* Check that the quota displayed on every account page is correct compared to what the server says it is.
+* Change the quota on the server. Make sure that the quota is updated within 30 seconds on the quota indicator on the client.  This need to be tested if the ui is visible when the change happen, or hidden when the change happen.
+* After a sync that uploaded files, the quota should be updated within 30 seconds.
+
 ## Windows Office Files
 * Save an office file under windows into the sync dir. Keep the file open in the office app. Every time the file is saved in the office app, the file should be synced.
 
