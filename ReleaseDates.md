@@ -19,7 +19,7 @@ Release Dates for the Desktop Client
   * Release Dates:
 
     ```
-    Beta1: jul 16 (six weeks)
-    RC1    jul 30
-    gold   aug 4
+    Beta1: Aug 6
+    RC1    Aug 17
+    gold   Aug 20
     ```
