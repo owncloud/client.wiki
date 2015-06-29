@@ -1,14 +1,4 @@
 Release Dates for the Desktop Client
-
-* ownCloud Client Release 1.8.2
-  * Release Dates:
-
-    ```
-    Beta1: may 22 
-    RC1    june 1
-    gold   june 4
-    ```
-
 * ownCloud Client Release 2.0.0
   * Multi Account (#3084)
   * File firewall support (understand the error codes)
@@ -23,3 +13,14 @@ Release Dates for the Desktop Client
     RC1    Aug 17
     gold   Aug 20
     ```
+
+* ownCloud Client Release 1.8.2
+  * Release Dates:
+
+    ```
+    Planned:                             Real:
+    Beta1: may 22                        
+    RC1    june 1
+    gold   june 4
+    ```
+
