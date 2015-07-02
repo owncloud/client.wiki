@@ -12,14 +12,15 @@ The QA engineer picks up the  list of bugs with the *Ready to Test* label and ve
 ### Releases
 For releases, the QA Engineer works based on a testplan. There is a generic [testplan](http://github.com/owncloud/client/wiki/Testing-Scenarios), but also, if applicable, a release specific test plan that is linked from the generic one. Both of them have to be tested with an upcoming release.
 
-To set up the test plans, the QA engineer needs detailed information on what new functionality or bug fixes is available in the new release. **Developers** are supposed to transfer QA related information from specific github issues to the Wiki pages. For issues, that involves information on how the issue can be reproduced, the circumstances under which stuff happens, how it was fixed. For new features, the Wiki page should explain what the new feature is, how it can be used in general, and how it can be tested.
-In short words, everything that makes QA work as easy as possible should go to the Wiki pages. 
+To set up the test plans, the QA engineer needs detailed information on what new functionality or bug fixes is available in the new release. 
+
+**Developers** are supposed to transfer QA related information from specific github issues to the Wiki pages. For issues, that involves information on how the issue can be reproduced, the circumstances under which stuff happens, how it was fixed. For new features, the Wiki page should explain what the new feature is, how it can be used in general, and how it can be tested. Please remember to link between the issues and the wiki page where applicable.
 
 QA engineers can either work directly work from the Wiki page, or create their own testplans based on that. QA also is supposed to document the testing efforts.
 
 ### Early Involvement of QA
 
-The earlier QA is involved in both bug fixing and new feature development, the better. QA is invited to give feedback all along the development process. This is happening in github. Developers are supposed to CC QA engineers as early as possible.
+The earlier QA is involved in both bug fixing and new feature development, the better. QA is invited to give feedback all along the development process. This is best happening in github. Developers are supposed to CC QA engineers as early as possible.
 
 ## Automatted QA
 
