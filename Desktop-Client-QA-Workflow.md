@@ -39,11 +39,9 @@ The scripts can be run manually on the developers machine on Linux, but not (yet
 *State:* The tx.pl scripts are part of the continous integration server. They run on every checkin.
 
 ### Smashbox 
-There is a test suite called [smashbox](http://github.com/cernbox/smashbox) which performs a whole variety of tests between server and multiple clients. 
+There is a test suite called [smashbox](http://github.com/cernbox/smashbox) which performs a whole variety of tests between server and multiple clients. There is also an [ownCloud branch](http://github.com/owncloud/smashbox).
 
-It would be great if this test suite could run on a regular basis or even as part of the CI process, depending on the time that is needed to run the whole suite. Some reporting would be great.
-
-*State:* Not yet running automatically but manually driven by Jakub Moscicki. Automation is WIP.
+*State:* Not yet running fully automated but manually driven by QA and Jakub Moscicki from CERN. Automation is WIP.
 
 ### Performance Tests
 Performance tests should be done on a regular base to be able to detect changes in one or the other direction. Only performance improvements should be accepted. For that, maybe every night a defined set of data should be uploaded from one client to a server and synced down to another client. The server can be on the same machine as the clients which minimizes network latency problems.
@@ -63,9 +61,4 @@ A first step is proper documentation of the algorithm, so that people can read a
 The sync alogrithm is documented in the [ownCloud Client Documentation](http://doc.owncloud.org/desktop/1.7/architecture.html).
 
 *State:* The documentation is started but could be improved.
-
-###Quick Check
-Based on conversation we had with [Prof. Benjamin Pierce](http://www.cis.upenn.edu/~bcpierce/) in CERN, Genf, we think that sync algorithm validation would make very much sense. That can be achieved utilizing a tool called Quick Check, which does sophisticated testing on a model based approach. 
-
-*State:* We try to get a phone call with Benjamin to discuss pros and cons.
 
