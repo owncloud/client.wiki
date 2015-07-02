@@ -5,12 +5,21 @@ This page describe the QA efforts that we do on ownCloud Desktop Client Developm
 The Desktop Team currently has one dedicated QA engineer. This is how we collaborate.
 
 ### Bugfixes
-Once reported bugs are fixed by one of the developers, the developer who fixed it sets the *Ready to Test* tag and mentions the SHA sum of the fixing commit. The bug is not closed. The QA engineer picks up the  list of bugs with that label and verifies the bug fix. If the bug is really fixed, the QA engineer closes the bug report. If not, the QA engineer removes the *Ready to Test* tag and comments the bug. The developer who worked on the bug fix picks the bug up again and fixes again.
+Once reported bugs are fixed by one of the developers, the developer who fixed it sets the *Ready to Test* tag and mentions the SHA sum of the fixing commit. The bug is not being closed by the developer.
+
+The QA engineer picks up the  list of bugs with the *Ready to Test* label and verifies that the bug fix. If the bug is really fixed, the QA engineer closes the bug report, ideally with a comment that it was verified successfully. If the bug is not fixed, the QA engineer removes the *Ready to Test* tag and comments the bug. The developer who worked on the bug fix picks the bug up again and fixes again.
 
 ### Releases
-For releases, the QA Engineer works based on a testplan. There is a generic [testplan](http://github.com/owncloud/client/wiki/Testing-Scenarios), but also, if applicable, release specific parts of the test plan. 
+For releases, the QA Engineer works based on a testplan. There is a generic [testplan](http://github.com/owncloud/client/wiki/Testing-Scenarios), but also, if applicable, a release specific test plan that is linked from the generic one. Both of them have to be tested with an upcoming release.
 
-To set up the test plans, the QA engineer needs detailed information on what new functionality or bug fixes is available in the new release.
+To set up the test plans, the QA engineer needs detailed information on what new functionality or bug fixes is available in the new release. **Developers** are supposed to transfer QA related information from specific github issues to the Wiki pages. For issues, that involves information on how the issue can be reproduced, the circumstances under which stuff happens, how it was fixed. For new features, the Wiki page should explain what the new feature is, how it can be used in general, and how it can be tested.
+In short words, everything that makes QA work as easy as possible should go to the Wiki pages. 
+
+QA engineers can either work directly work from the Wiki page, or create their own testplans based on that. QA also is supposed to document the testing efforts.
+
+### Early Involvement of QA
+
+The earlier QA is involved in both bug fixing and new feature development, the better. QA is invited to give feedback all along the development process. This is happening in github. Developers are supposed to CC QA engineers as early as possible.
 
 ## Automatted QA
 
