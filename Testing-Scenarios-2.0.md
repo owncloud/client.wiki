@@ -15,7 +15,7 @@
 * when there is a new shared folder of more than 100M, one get a notification in the account settings.
 * The selective sync items of such folder are red and disabled by default until confirmed
 
-### Long Pathnames in Windows https://github.com/owncloud/client/issues/60
+### Long Pathnames in Windows [https://github.com/owncloud/client/issues/60]
 * on Windows, now long Pathnames that are longer than 260 bytes can be used. 
 * To test, create deep pathes and put files in, let sync. Verify that all operations like adding, editing, removing, renaming of files works in deep directories and all is propagated nicely to the server.
 
