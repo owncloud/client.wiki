@@ -10,7 +10,7 @@
 * When one folder is expended there should be a message explaining selective sync
 * Selective sync should work as before
 
-### Confirm feature  [https://github.com/owncloud/client/issues/3148]
+### Confirm feature  bug #3148 [https://github.com/owncloud/client/issues/3148]
 * Shared folder of more than 100M are not sync'ed by default
 * when there is a new shared folder of more than 100M, one get a notification in the account settings.
 * The selective sync items of such folder are red and disabled by default until confirmed
