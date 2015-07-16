@@ -2,6 +2,8 @@
 * The config (account and folders) from the previous version should be kept when upgrading
 * One can now configure several accounts by pressing on the new account button in the general settings
 * accounts can be deleted
+* the accounts show up in the owncloud tray icon menu, the actions there work correctly
+* the overall tray icon status correctly adjusts as folders and accounts change state
 
 ### Selective sync new UI
 * The selective sync is now in the main account page in the config.
