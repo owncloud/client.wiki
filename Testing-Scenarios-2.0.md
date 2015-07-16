@@ -23,4 +23,6 @@
 * on Windows, now long Pathnames that are longer than 260 bytes can be used. 
 * To test, create deep pathes and put files in, let sync. Verify that all operations like adding, editing, removing, renaming of files works in deep directories and all is propagated nicely to the server.
 
+### Windows Installer uses a Different name for the install path [https://github.com/owncloud/client/issues/3445]
+* on Windows, the installer now uses a "clean" name for building up the default install path, ie. without colons and such. The update case needs to be tested. Please find a branding that has a different APPLICATION_NAME and APPLICATION_SHORTNAME. Install the old version first, and update to the new 2.0.0. After that, the old directory (for example c:\program files\my owncloud\owncloud.exe) should be gone, but the new one c:\program files\myowncloud\owncloud.exe) should be there, assuming that APPLICATION_SHORTNAME=myowncloud and APPLICATION_NAME="my owncloud".
 
