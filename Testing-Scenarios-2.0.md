@@ -1,4 +1,4 @@
-### Multi accounts  [https://github.com/owncloud/client/issues/3084]
+### [Multi accounts](https://github.com/owncloud/client/issues/3084)
 * The config (account and folders) from the previous version should be kept when upgrading
 * One can now configure several accounts by pressing on the new account button in the general settings
 * accounts can be deleted
@@ -14,19 +14,19 @@
 * When one folder is expended there should be a message explaining selective sync
 * Selective sync should work as before
 
-### Confirm feature [https://github.com/owncloud/client/issues/3148]
+### [Confirm feature](https://github.com/owncloud/client/issues/3148)
 * Shared folder of more than 100M are not sync'ed by default
 * when there is a new shared folder of more than 100M, one get a notification in the account settings.
 * The selective sync items of such folder are red and disabled by default until confirmed
 
-### Long Pathnames in Windows [https://github.com/owncloud/client/issues/60]
+### [Long Pathnames in Windows](https://github.com/owncloud/client/issues/60)
 * on Windows, now long Pathnames that are longer than 260 bytes can be used. 
 * To test, create deep pathes and put files in, let sync. Verify that all operations like adding, editing, removing, renaming of files works in deep directories and all is propagated nicely to the server.
 
-### Windows Installer uses a Different name for the install path [https://github.com/owncloud/client/issues/3445]
+### [Windows Installer uses a different name for the install path](https://github.com/owncloud/client/issues/3445)
 * on Windows, the installer now uses a "clean" name for building up the default install path, ie. without colons and such. The update case needs to be tested. Please find a branding that has a different APPLICATION_NAME and APPLICATION_SHORTNAME. Install the old version first, and update to the new 2.0.0. After that, the old directory (for example c:\program files\my owncloud\owncloud.exe) should be gone, but the new one c:\program files\myowncloud\owncloud.exe) should be there, assuming that APPLICATION_SHORTNAME=myowncloud and APPLICATION_NAME="my owncloud".
 
-### Window Installer has page to remove app data removed [https://github.com/owncloud/client/issues/3461]
+### [Window Installer has page to remove app data removed](https://github.com/owncloud/client/issues/3461)
 
 * When upgrading a 2.0 pre ownCloud (applies to snapshots past 15.07.2015) to another one or 2.0 alpha, beta, rc or final, you ***should not*** see a page in the upgrade wizard offering to remove the application's AppData (see screenshot on original bug for reference).
 * When uninstalling 2.0, you ***should not*** see a page in the upgrade wizard offering to remove the application's AppData (see screenshot on original bug for reference).
