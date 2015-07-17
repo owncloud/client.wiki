@@ -31,3 +31,18 @@
 * When upgrading a 2.0 pre ownCloud (applies to snapshots past 15.07.2015) to another one or 2.0 alpha, beta, rc or final, you ***should not*** see a page in the upgrade wizard offering to remove the application's AppData (see screenshot on original bug for reference).
 * When uninstalling 2.0, you ***should not*** see a page in the upgrade wizard offering to remove the application's AppData (see screenshot on original bug for reference).
 *When upgrading from 1.8.x or earlier, to a 2.0 snapshot (applies to snapshots past 15.07.2015), alpha, beta, rc or final, you ***should*** see a page in the upgrade wizard offering to remove the application's AppData (see screenshot on original bug for reference). Reason: This dialog is provided by the already installed version.
+
+### [Proxy auth](https://github.com/owncloud/enterprise/issues/710)
+
+* When 'Use system proxy' is selected, a proxy may still need authentication.
+* In such a case the client will pop up a dialog asking for username and password.
+* This password is saved and does not need to be reentered when the client restarts.
+* It even persists when the system proxy changes to another server and back.
+
+Test hints:
+* Linux: use the http_proxy environment variable and mitmproxy to test. Like
+```
+mitmproxy -p 8080 --singleuser foo:bar
+http_proxy=http://localhost:8080 ./owncloud
+```
+* Windows: Set the system proxy in the internet explorer connection settings.
