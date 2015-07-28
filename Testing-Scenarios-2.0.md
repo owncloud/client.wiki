@@ -46,3 +46,9 @@ mitmproxy -p 8080 --singleuser foo:bar
 http_proxy=http://localhost:8080 ./owncloud
 ```
 * Windows: Set the system proxy in the internet explorer connection settings.
+
+### [OS X 10.10 overlay icons](https://github.com/owncloud/client/issues/2340)
+* Two implementations of the finder plugin are available, activated depending on OS X's version, one on 10.9 and earlier and one on 10.10
+* Both plugins have changed the way that they connect to the client to fetch file sync statuses, they now use a synchronous NSConnection instead of a unix socket. This means that heavy synchronisations on old machines could be problematic and would be worth testing.
+* We have to change the way that we finish a sync in the >10.10 version, in which case some files could be stuck in a syncing state even after the sync is done.
+* The plugin should try to reconnect automatically to the client every 5 seconds in any situation
