@@ -21,7 +21,9 @@ Release-1 Week:
 For all Betas and RCs:
 * [ ] Edit ```VERSION.cmake``` to set the suffix to beta1, beta2 etc.
 * [ ] Create the beta tarball using Jenkins job ownCloud-client-source
-* [ ] Create builds for Windows, Mac and Linux
+* [ ] Create build for Windows using rotor job owncloud-client-win32
+* [ ] Create build for Mac using rotor, job owncloud-client-osx 
+* [ ] Create Linux builds using rotor job owncloud-client-linux building both themes 'ownCloud' and 'testpilotcould'
 * [ ] Copy builds from ```daily``` to ```testing``` on download.owncloud.com, double check the download links.
 * [ ] Inform community mailinglists devel@owncloud.org and testpilots@owncloud.org
 * [ ] Inform internal mailinglist release-coordination@owncloud.com
