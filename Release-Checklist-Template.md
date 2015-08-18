@@ -19,7 +19,8 @@ Release-1 Week:
 * [ ] Inform GCX knows the next version is about 1 week out (gcx@owncloud.com)
 
 For all Betas and RCs:
-* [ ] Edit ```VERSION.cmake``` to set the suffix to beta1, beta2 etc.
+* [ ] Branch off a release branch called <version>-rcX or <version>-betaX
+* [ ] Edit ```VERSION.cmake``` to set the suffix to beta1, beta2 etc. Commit the result to the release branch only
 * [ ] Create the beta tarball using Jenkins job ownCloud-client-source
 * [ ] Create build for Windows using rotor job owncloud-client-win32
 * [ ] Create build for Mac using rotor, job owncloud-client-osx 
@@ -28,6 +29,8 @@ For all Betas and RCs:
 * [ ] Inform community mailinglists devel@owncloud.org and testpilots@owncloud.org
 * [ ] Inform internal mailinglist release-coordination@owncloud.com
 * [ ] Update the owncloud.org webpage, section testing, by providing a pull request to the https://github.com/owncloud/owncloud.org github repository.
+* [ ] Create a signed tag
+* [ ] Remove the release branch (?)
 
 Day before Release:
 * [ ] Check the translations coming from transifex: All synchronized?
@@ -37,16 +40,14 @@ Day before Release:
 * [ ] Inform product management and marketing that we are 1 day out
 
 On Release Day:
+* [ ] Branch off a release branch called <version>-rcX or <version>-betaX
+* [ ] Double check ```VERSION.cmake```: Check the version number settings and suffix (beta etc.) to be removed. Commit change to release branch only!
 * [ ] Add last updates to Changelog in the client source repository.
-* [ ] Pick SHAs to build from (client) (automated by `ownCloud-client-source` jenkins job)
- * `git rev-parse master` returns SHA of current checkout
-* [ ] Double check ```VERSION.cmake```: Check the version number settings and suffix (beta etc.) to be removed.
 * [ ] Create tar ball (automated by `ownCloud-client-source` jenkins job)
 * [ ] Copy the source tarball from the daily to the stable dir on download.o.o 
 * [ ] Announce the source tarball on the packaging mailing list packaging@owncloud.org
 * [ ] Build Windows packages
 * [ ] Build Mac OS X packages
- * Sign package `$srcdir/admin/osx/sign_dmg.sh file.dmg <identity>`, result is in signed_file.dmg (automated now)
 * [ ] Build Linux packages by running the jenkins job ownCloud-client-linux with proper parameters
  * Update [OBS repository](https://build.opensuse.org/project/show?project=isv%3AownCloud%3Adesktop) `isv:ownCloud:desktop` (or `isv:ownCloud:community:testing` for RC/Beta)
  * Check if patches still apply in the linux packages
@@ -57,9 +58,9 @@ On Release Day:
   * source tarballs
 * [ ] Re-download Win and Mac builds and check signature.
 * [ ] Perform smoke test (Install, make sure it does not explode, and check if all version indicators are correct)
-  * If all is good, tag build SHAs from step 2
-* Create an submitrequest to the www repository to update the install page and the changelog on owncloud.org
-* [ ] Update ASCII changelog on http://download.owncloud.com/download/changelog-client 
+  * If all is good, create a signed tag with build SHAs from the release branch
+* Create an submitrequest to the owncloud.org repository to update the install page and the changelog on owncloud.org
+* [ ] Update ASCII Changelog on http://download.owncloud.com/download/changelog-client 
 * [ ] Keep the packaging mailinglist packaging@owncloud.org informed and announce the final sources.
 * [ ] Create git tags in github client repository.
 * [ ] Update the updater script ```clientupdater.php```
