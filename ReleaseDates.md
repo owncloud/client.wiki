@@ -8,11 +8,11 @@ Release Dates for the Desktop Client
 
   * Release Dates:
 
-    ```
-    Beta1: Aug 6
-    RC1    Aug 17
-    gold   Aug 20
-    ```
+    **Release**| **Planned** | **Actual**
+    -------|---------|------
+    Beta1: | Aug 6   | Aug 11
+    RC1    | Aug 17  | Aug 18
+    gold   | Aug 20  | Aug ??
 
 * ownCloud Client Release 1.8.2
   * Release Dates:
@@ -23,4 +23,3 @@ Release Dates for the Desktop Client
     RC1    june 1
     gold   june 4
     ```
-
