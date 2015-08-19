@@ -18,7 +18,7 @@ Release Dates for the Desktop Client
   * Release Dates:
 
     ```
-    Planned:                             Real:
+    Planned:
     Beta1: may 22                        
     RC1    june 1
     gold   june 4
