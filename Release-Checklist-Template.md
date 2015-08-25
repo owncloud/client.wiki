@@ -29,7 +29,7 @@ For all Betas and RCs:
 * [ ] Inform community mailinglists devel@owncloud.org and testpilots@owncloud.org
 * [ ] Inform internal mailinglist release-coordination@owncloud.com
 * [ ] Update the owncloud.org webpage, section testing, by providing a pull request to the https://github.com/owncloud/owncloud.org github repository.
-* [ ] Create a signed tag
+* [ ] Create a signed tag using ```git tag -u E94E7B37 tagname```
 * [ ] Remove the release branch (?)
 
 Day before Release:
@@ -62,7 +62,7 @@ On Release Day:
 * Create an submitrequest to the owncloud.org repository to update the install page and the changelog on owncloud.org
 * [ ] Update ASCII Changelog on http://download.owncloud.com/download/changelog-client 
 * [ ] Keep the packaging mailinglist packaging@owncloud.org informed and announce the final sources.
-* [ ] Create git tags in github client repository.
+* [ ] Create git signed tag in github client repository using ```git tag -u E94E7B37 tagname```
 * [ ] Update the updater script ```clientupdater.php```
 * [ ] Send out Social (tweet, blog, other)
 * [ ] Send out customer communication (if any)
