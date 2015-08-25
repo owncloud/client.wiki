@@ -43,7 +43,7 @@ On Release Day:
 * [ ] Branch off a release branch called <version>-rcX or <version>-betaX
 * [ ] Double check ```VERSION.cmake```: Check the version number settings and suffix (beta etc.) to be removed. Commit change to release branch only!
 * [ ] Add last updates to Changelog in the client source repository.
-* [ ] Create tar ball (automated by `ownCloud-client-source` jenkins job)
+* [ ] Create tar ball (automated by `ownCloud-client-source` jenkins job) and **immediately** sign it.
 * [ ] Copy the source tarball from the daily to the stable dir on download.o.o 
 * [ ] Announce the source tarball on the packaging mailing list packaging@owncloud.org
 * [ ] Build Windows packages
@@ -56,7 +56,7 @@ On Release Day:
   * Windows binary package
   * Mac binary package
   * source tarballs
-* [ ] Re-download Win and Mac builds and check signature.
+* [ ] Re-download Win and Mac builds and check signature. On Mac: Interactive in installer window, for Win use Linux: ```osslsigncode verify ownCloud-version-setup.exe```
 * [ ] Perform smoke test (Install, make sure it does not explode, and check if all version indicators are correct)
   * If all is good, create a signed tag with build SHAs from the release branch
 * Create an submitrequest to the owncloud.org repository to update the install page and the changelog on owncloud.org
