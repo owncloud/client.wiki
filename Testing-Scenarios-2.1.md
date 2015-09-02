@@ -4,3 +4,5 @@
   Or that a login window should be shown, but that a "can't login" notification is shown instead (for example if a Sign In button is pressed).
 * A notification should be shown if the login credentials have been invalidated by the server, or at startup
 * A login window should be shown if the user explicitly request to login, either through the new Sign In button in the account settings, either through the tray icon.
+
+### [Sharing with ownCloud Users and Groups](https://github.com/owncloud/client/issues/3537)
