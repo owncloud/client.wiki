@@ -6,3 +6,7 @@
 * A login window should be shown if the user explicitly request to login, either through the new Sign In button in the account settings, either through the tray icon.
 
 ### [Sharing with ownCloud Users and Groups](https://github.com/owncloud/client/issues/3537)
+
+### [Faster local discovery phase](https://github.com/owncloud/client/issues/2297)
+
+Acceptance criteria: Local repository discovery does not take noticeable time any more. Uploads of new files start immediately.
