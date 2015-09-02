@@ -12,3 +12,5 @@
 Acceptance criteria: Local repository discovery does not take noticeable time any more. Uploads of new files start immediately.
 
 ### [Fetch Configurations from Server](https://github.com/owncloud/client/issues/1597)
+
+### [New Activity View](https://github.com/owncloud/client/issues/3728)
