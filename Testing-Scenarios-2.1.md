@@ -5,7 +5,7 @@
 * A notification should be shown if the login credentials have been invalidated by the server, or at startup
 * A login window should be shown if the user explicitly request to login, either through the new Sign In button in the account settings, either through the tray icon.
 
-### [Sharing with ownCloud Users and Groups](https://github.com/owncloud/client/issues/3537)
+### [Sharing with ownCloud Users and Groups](https://github.com/owncloud/client/issues/3737)
 
 ### [Faster local discovery phase](https://github.com/owncloud/client/issues/2297)
 
