@@ -14,7 +14,7 @@ Release Dates for the Desktop Client
     RC1    | Aug 17  | Aug 18
     gold   | Aug 20  | Aug ??
 
-* ownCloud Client Release 2.0.1
+* ownCloud Client Release 2.0.2
   * Release Dates:
 
     **Release**| **Planned** | **Actual**
