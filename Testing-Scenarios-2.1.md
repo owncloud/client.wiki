@@ -18,3 +18,14 @@ Acceptance criteria: Local repository discovery does not take noticeable time an
 ### [Fetch Configurations from Server](https://github.com/owncloud/client/issues/1597)
 
 ### [New Activity View](https://github.com/owncloud/client/issues/3728)
+
+### [Disk Space Checks](https://github.com/owncloud/client/issues/2939)
+
+* If the free disk space is below a critical amount (C), syncs won't start.
+* If the free disk space falls below a critical amount (C) at the start of a sync download, the sync is aborted.
+* If a download would reduce the free disk space below a buffer amount (B), the download is skipped.
+* Skipped downloads produce an error once and are blacklisted - they only appear as soft errors from then on.
+
+Test hints:
+* The default for the critical amount (C) is 50 MB and can be overridden with the `OWNCLOUD_CRITICAL_FREE_SPACE` environment variable (the value is in bytes).
+* The default for the buffer amount (B) is 250 MB and can be overridden with `OWNCLOUD_FREE_SPACE` environment variable.
