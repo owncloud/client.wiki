@@ -27,12 +27,12 @@ Acceptance criteria: Local repository discovery does not take noticeable time an
 * Skipped downloads produce an error once and are blacklisted - they only appear as soft errors from then on.
 
 Test hints:
-* The default for the critical amount (C) is 50 MB and can be overridden with the `OWNCLOUD_CRITICAL_FREE_SPACE` environment variable (the value is in bytes).
-* The default for the buffer amount (B) is 250 MB and can be overridden with `OWNCLOUD_FREE_SPACE` environment variable.
+* The default for the critical amount (C) is 50 MB and can be overridden with the `OWNCLOUD_CRITICAL_FREE_SPACE_BYTES` environment variable (the value is in bytes).
+* The default for the buffer amount (B) is 250 MB and can be overridden with `OWNCLOUD_FREE_SPACE_BYTES` environment variable.
 
 Possible test cases:
-* Set `OWNCLOUD_CRITICAl_FREE_SPACE` to a value that's around, but less than, the current free space. Check that up and downloads work. Check that once the threshold is passed, no syncs are done.
-* Set `OWNCLOUD_FREE_SPACE` to a value that's around, but less than, the current free space. Check that small downloads still work, but files that'd make it cross the threshold are not downloaded.
+* Set `OWNCLOUD_CRITICAl_FREE_SPACE_BYTES` to a value that's around, but less than, the current free space. Check that up and downloads work. Check that once the threshold is passed, no syncs are done.
+* Set `OWNCLOUD_FREE_SPACE_BYTES` to a value that's around, but less than, the current free space. Check that small downloads still work, but files that'd make it cross the threshold are not downloaded.
 
 ### [Share permissions](https://github.com/owncloud/client/issues/3244)
 
