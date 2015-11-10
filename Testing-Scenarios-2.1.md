@@ -33,3 +33,7 @@ Test hints:
 Possible test cases:
 * Set `OWNCLOUD_CRITICAl_FREE_SPACE` to a value that's around, but less than, the current free space. Check that up and downloads work. Check that once the threshold is passed, no syncs are done.
 * Set `OWNCLOUD_FREE_SPACE` to a value that's around, but less than, the current free space. Check that small downloads still work, but files that'd make it cross the threshold are not downloaded.
+
+### [Share permissions](https://github.com/owncloud/client/issues/3244)
+
+When a directory is shared as read-only, the files inside will be marked as such. When the share permissions are changed, the file permissions are updated.
