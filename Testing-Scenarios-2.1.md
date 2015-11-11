@@ -10,6 +10,17 @@
 The client should work with a server setup with file firewall properly. To test set, set up a file firewall on the server, configure some cases where the firewall refuses some files to be uploaded and check if the client displays proper error messages and such.
 
 ### [Sharing with ownCloud Users and Groups](https://github.com/owncloud/client/issues/3737)
+* Share window should not open when sharing is disabled
+* If used on server < 8.2 only the links sharing should show
+* Try to share with multiple
+  * Users
+  * Groups
+  * Federated users
+* Add and remove a share multiple times should work
+* Searching for users/groups in the searchbar should not display users/groups already shared with
+* Changing permissions should work (you can verify on the webinterface if it actually changes)
+* You can't share with yourself (should not show up in search list)
+
 
 ### [Faster local discovery phase](https://github.com/owncloud/client/issues/2297)
 
