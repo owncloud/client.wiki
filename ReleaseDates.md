@@ -28,7 +28,7 @@ Release Dates for the Desktop Client
 
     **Release**| **Planned** | **Actual**
     -------|---------|------
-    Beta1: | Oct 15   | ??
-    RC1    | Oct 29  | ??
-    gold   | Nov 3  | ??
+    Beta1: | Nov 16  | Nov 17
+    RC1    | Nov 26  | ??
+    gold   | Dec 1   | ??
 
