@@ -26,6 +26,8 @@ The client should work with a server setup with file firewall properly. To test 
 
 Acceptance criteria: Local repository discovery does not take noticeable time any more. Uploads of new files start immediately.
 
+Note: This was not implemented?!
+
 ### [Fetch Configurations from Server](https://github.com/owncloud/client/issues/1597)
 
 ### [New Activity View](https://github.com/owncloud/client/issues/3728)
