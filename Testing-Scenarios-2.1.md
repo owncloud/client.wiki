@@ -57,9 +57,7 @@ When an .eml file is uploaded, its content checksum is stored in the database. I
 
 ### [Relaxed Character limitations / Early server upload feedback](https://github.com/owncloud/client/issues/3736)
 
-All files that can be represented by the client OS and its filesystem should now be syncable to the server, unless there is a server side limitation. In this case, the server will show an error, and then resume with an informational icon. If a file cannot be uploaded due to other reasons (file firewall, storage backend limitations), the server will also reject a file before it actually gets uploaded, the client will handle the error as described above. If a client cannot represent the file name in the filesystem, it will inform about this fact. No download will occur. 
-
-#### Test
+All files that can be represented by the client OS and its filesystem should now be syncable to the server, unless there is a server side limitation. In this case, the server will show an error, and then resume with an informational icon. If a file cannot be uploaded due to other reasons (file firewall, storage backend limitations), the server will also reject a file before it actually gets uploaded, the client will handle the error as described above. If a client cannot represent the file name in the filesystem, it will inform about this fact. No download will occur. Test:
 
 1. Add a file that cannot be represented on Windows (including a colon (`:`) for instance).
 2. Sync the file up, and sync it down it on clients installed on Linux, Mac OS and Linux respective. The up/downsync is expected to succeed on all platforms but Windows.
