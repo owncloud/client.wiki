@@ -53,4 +53,4 @@ When a directory is shared as read-only, the files inside will be marked as such
 
 ### [.eml checksumming](https://github.com/owncloud/client/issues/3235)
 
-When an .eml file is uploaded, it's content checksum is stored in the database. If the file is later touched (modification time changes, content does not) it is not uploaded again. The client detects that by computing the content checksum again and comparing it to the checksum of the last upload.
+When an .eml file is uploaded, its content checksum is stored in the database. If the file is later touched (modification time changes, content does not) it is not uploaded again. The client detects that by computing the content checksum again and comparing it to the checksum of the last upload.
