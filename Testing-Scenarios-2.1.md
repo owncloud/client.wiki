@@ -54,3 +54,7 @@ When a directory is shared as read-only, the files inside will be marked as such
 ### [.eml checksumming](https://github.com/owncloud/client/issues/3235)
 
 When an .eml file is uploaded, its content checksum is stored in the database. If the file is later touched (modification time changes, content does not) it is not uploaded again. The client detects that by computing the content checksum again and comparing it to the checksum of the last upload.
+
+### [Relaxed Character limitations / Early server upload feedback](https://github.com/owncloud/client/issues/3736)
+
+All files that can be represented by the client OS and its filesystem should now be syncable to the server, unless there is a server side limitation. In this case, the server will show an error, and then resume with an informational icon. If a file cannot be uploaded due to other reasons (file firewall, storage backend limitations), the server will also reject a file before it actually gets uploaded, the client will handle the error as described above. If a client cannot represent the file name in the filesystem, it will inform about this fact. No download will occur. Test: Add a file that cannot be represented on Windows (including a colon (`:`) for instance). Upload the file, and download it on clients installed on Linux, Mac OS and Linux. It is expected to succeed on all platforms but Windows.
