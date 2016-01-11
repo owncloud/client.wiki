@@ -1,4 +1,32 @@
 Release Dates for the Desktop Client
+
+* ownCloud Client Release 2.1.1
+  * Release Dates:
+
+    **Release**| **Planned** | **Actual**
+    -------|---------|------
+    Beta1: | Jan 18  | ??
+    RC1    | Jan 26  | ??
+    gold   | Jan 28  | ??
+
+* ownCloud Client Release 2.1.0
+  * Release Dates:
+
+    **Release**| **Planned** | **Actual**
+    -------|---------|------
+    Beta1: | Nov 16  | Nov 17
+    RC1    | Nov 26  | Nov 26
+    gold   | Dec 1   | Dec 3
+
+* ownCloud Client Release 2.0.2
+  * Release Dates:
+
+    **Release**| **Planned** | **Actual**
+    -------|---------|------
+    Beta1: | Sept 15  | Sept 16
+    RC1    |          | Oct 16
+    gold   |          | Oct 21
+
 * ownCloud Client Release 2.0.0
   * Multi Account (#3084)
   * File firewall support (understand the error codes)
@@ -14,21 +42,4 @@ Release Dates for the Desktop Client
     RC1    | Aug 17  | Aug 18
     gold   | Aug 20  | Aug ??
 
-* ownCloud Client Release 2.0.2
-  * Release Dates:
-
-    **Release**| **Planned** | **Actual**
-    -------|---------|------
-    Beta1: | Sept 15  | Sept 16
-    RC1    |          | Oct 16
-    gold   |          | Oct 21
-
-* ownCloud Client Release 2.1
-  * Release Dates:
-
-    **Release**| **Planned** | **Actual**
-    -------|---------|------
-    Beta1: | Nov 16  | Nov 17
-    RC1    | Nov 26  | ??
-    gold   | Dec 1   | ??
 
