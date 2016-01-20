@@ -5,14 +5,14 @@ Release-1 Week:
 * [ ] Check if we should update the bundled sqlite3 (https://github.com/owncloud/client/tree/master/src/3rdparty/sqlite3)
 * [ ] Check if we should update Sparkle on build machine (https://github.com/sparkle-project/Sparkle/releases)
 * [ ] Ensure up-to-date dependencies (e.g. [latest Qt version](http://qt-project.org/downloads#qt-lib) is installed on the machine and picked up (cmake output)
+* [ ] Ensure the crash reporter server is up
 * [ ] Check nightly builds are up and running, that is Jenkins jobs ownCloud-client-linux, ownCloud-client-osx and ownCloud-client-win32 all green.
 * [ ] Build branded clients through the scripting machine and smoke test one or two branded clients (especially with predefined url)
 * [ ] Upload a nightly build of the windows version to virustotal.com
   * Contact AV vendors whom's engine reports a virus
 * [ ] Documentation should be online before the release http://doc.owncloud.org/desktop/1.X/
 * [ ] QA goes over https://github.com/owncloud/mirall/wiki/Testing-Scenarios
-* [ ] Communicate the release schedule on mailinglist release-coordination@owncloud.com
-* [ ] Give a high level overview of the upcoming new features, changes etc.
+* [ ] Communicate the release schedule on mailinglist release-coordination@owncloud.com. Give a high level overview of the upcoming new features, changes etc.
 * [ ] Make sure to have `client/ChangeLog` updated
  * use `git log --format=oneline v<lastrelease>...master` if your memory fails you
 * [ ] Ensure marketing is aware and prepared for the release (social, .com website, cust. communications)
@@ -21,22 +21,23 @@ Release-1 Week:
 For all Betas and RCs:
 * [ ] Branch off a release branch called <version>-rcX or <version>-betaX
 * [ ] Edit ```VERSION.cmake``` to set the suffix to beta1, beta2 etc. Commit the result to the release branch only
+* [ ] Create build for Windows using rotor job owncloud-client-win32 (uncheck the "nightly build" checkbox, check the "sign package" checkboxes) both themes 'ownCloud' and 'testpilotcould'
+* [ ] Create build for Mac using rotor, job owncloud-client-osx (uncheck the "nightly build" checkbox, check the "sign package" checkboxes) both themes 'ownCloud' and 'testpilotcould'
 * [ ] Create the beta tarball using Jenkins job ownCloud-client-source
-* [ ] Create build for Windows using rotor job owncloud-client-win32
-* [ ] Create build for Mac using rotor, job owncloud-client-osx 
-* [ ] Create Linux builds using rotor job owncloud-client-linux building both themes 'ownCloud' and 'testpilotcould'
+* [ ] Create Linux builds using rotor job owncloud-client-linux building both themes 'ownCloud' and 'testpilotcould' (this magically interacts with the ownCloud-client-source job)
 * [ ] Copy builds from ```daily``` to ```testing``` on download.owncloud.com, double check the download links.
-* [ ] Inform community mailinglists devel@owncloud.org and testpilots@owncloud.org
-* [ ] Inform internal mailinglist release-coordination@owncloud.com
 * [ ] Update the owncloud.org webpage, section testing, by providing a pull request to the https://github.com/owncloud/owncloud.org github repository.
+* [ ] Inform community mailinglists devel@owncloud.org and testpilots@owncloud.org and packaging@owncloud.org
+* [ ] Inform internal mailinglist release-coordination@owncloud.com
 * [ ] Create a signed tag using ```git tag -u E94E7B37 tagname```
-* [ ] Remove the release branch (?)
+* [ ] Check crash reporter
 
 For first Beta of a Major or Minor release:
 * [ ] branch off master to new version branch (e.g. master -> 2.1, when releasing 2.1)
 * [ ] Adjust `VERSION.cmake` in master and count up (e.g. 2.2)
 * [ ] Adjust translation jobs for [client](https://ci.owncloud.org/view/translation-sync/job/translation-sync-client/) and [NSIS](https://ci.owncloud.org/view/translation-sync/job/translation-sync-client-nsis/) to point to the release branch (e.g. 2.1).
 * [ ] Make sure there is a job for the docs of the new master branch and the current release branch on rotor.
+* [ ] check if enterprise issues are fixed
 
 Day before Release:
 * [ ] Check the translations coming from transifex: All synchronized?
