@@ -2,7 +2,7 @@
 
 Triaging: we go over the issues briefly and try to guess tags and assignee and milestone
 
-The milestone is an indication, gold-ticket however are the important issues for the releases. Anything else can be pushed to any milestone at any moment. One should therefore not look at the total amount of open bug in the milestone, only the amount of gold-ticket
+The milestone is an indication, gold-ticket however are the important issues for the releases. Anything else can be pushed to any milestone at any moment. One should therefore not look at the total amount of open bug in the milestone, only the amount of gold-ticket minus ReadyToTest.
 
 Assignement:  issue should be assigned to someone. This means that this bug will be taken care of.  If someone think he cannot do it or does not want to do it, the assignement shall be removed.
 
