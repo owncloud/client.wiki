@@ -8,4 +8,4 @@ If you sync with a server 6, you should get a red warning and the sync folder sh
 
 ### Test with new Credential store on Windows
 
-When upgrading from a working 2.1.x installation on Windows to 2.2, the client should not ask for an update.
+When upgrading from a working 2.1.x installation on Windows to 2.2, the client should not ask for a password.
