@@ -21,7 +21,7 @@ This error was reproduceable only if the client could open the sync journal on s
 
 What should happen is that the client shows an error for a short time and than starts to sync again. What must **not** happen is that the client can not query the database anymore, log a lot of errors (check using the client log file) and/or forget the selective sync settings.
 
-### Notifications 
+### Notifications [#3733](https://github.com/owncloud/client/issues/3733) 
 
 To test notifications there are two ways:
 
