@@ -20,3 +20,14 @@ This error was reproduceable only if the client could open the sync journal on s
 4. Wake the machine again. AFTER it started, plug the disk in again. That will make the client start without disk.
 
 What should happen is that the client shows an error for a short time and than starts to sync again. What must **not** happen is that the client can not query the database anymore, log a lot of errors (check using the client log file) and/or forget the selective sync settings.
+
+### Notifications 
+
+To test notifications there are two ways:
+
+1. Create a remote share. The user who is shared with will receive a notification. It has Accept- and Decline buttons. After the user selected one of the two buttons, the notification will go away
+2. The announcement app. With it, the admin can create simple announcements for all users. On the client the user can close this using a Close-Button. Since it is under the Admins control to remove the announcement, it re-appears on new start of the client. That is intended as the notifications are not stored locally.
+
+The user receives tray notifications if new notifications show up. 
+
+The client polls for new notifications every 5 minutes by default, which can be changed through the config file with parameter `notificationRefreshInterval`.
