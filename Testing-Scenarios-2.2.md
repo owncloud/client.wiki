@@ -13,6 +13,7 @@ When upgrading from a working 2.1.x installation on Windows to 2.2, the client s
 ### Test Handle errors of database transactions [#4632](https://github.com/owncloud/client/issues/4632) 
 
 This error was reproduceable only if the client could open the sync journal on start, but later looses the file. That we could do on windows performing these steps:
+
 1. Sync to a removeable file system, such as USB disk or USB stick, formatted NTFS
 2. During sync, hibernate the computer
 3. Remove the disk
