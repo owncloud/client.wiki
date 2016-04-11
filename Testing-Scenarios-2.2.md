@@ -10,7 +10,7 @@ If you sync with a server 6, you should get a red warning and the sync folder sh
 
 When upgrading from a working 2.1.x installation on Windows to 2.2, the client should not ask for a password.
 
-### Test Handle errors of database transactions #4632 
+### Test Handle errors of database transactions [#4632](https://github.com/owncloud/client/issues/4632) 
 
 This error was reproduceable only if the client could open the sync journal on start, but later looses the file. That we could do on windows performing these steps:
 1. Sync to a removeable file system, such as USB disk or USB stick, formatted NTFS
