@@ -31,3 +31,13 @@ To test notifications there are two ways:
 The user receives tray notifications if new notifications show up. 
 
 The client polls for new notifications every 5 minutes by default, which can be changed through the config file with parameter `notificationRefreshInterval`.
+
+### Overlay Icons
+
+The overlay icon SocketAPI which communicates to the native file manager plugins from client side got some significant changes. It is important to do good general testing of the overlay icon functionality.
+
+Specifically:
+- Do the overlay icons reflect the overall status such as Synced, Status "to sync", Error, Ignored?
+- Behavior if the sync of a folder is paused
+- Disconnect and reconnect behavior if the client is closed and re-started. Do the icons come back properly.
+- Across all platforms Windows, Mac and Linux as there is a lot of platform specific code involved.
