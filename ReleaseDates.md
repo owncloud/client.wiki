@@ -5,9 +5,9 @@ Release Dates for the Desktop Client
 
     **Release**| **Planned** | **Actual**
     -------|---------|------
-    Beta1: |         | 
-    RC1    |         |  
-    gold   |         |  
+    Beta1: | April 25| 
+    RC1    | May 9   |  
+    gold   | May 12  |  
 
 * ownCloud Client Release 2.1.1 (2016)
   * Release Dates:
