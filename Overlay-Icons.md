@@ -1,4 +1,6 @@
-There are two basic types of OLI: Icons to display the sharing state (see mirall https://github.com/owncloud/mirall/issues/1743 ) and icons to visualize the sync state (see https://github.com/owncloud/mirall/issues/1818 ).
+There are two basic types of OLI: Icons to display the sharing state and icons to visualize the sync state. This is explained [in the documentation](https://github.com/owncloud/client/blob/master/doc/navigating.rst).
+
+Original specification: [#1743](https://github.com/owncloud/client/issues/1743) and [#1818](https://github.com/owncloud/client/issues/1818)
 
 This page is to summarize the technical specification, for discussion, errors and stuff please use the issue tracker with the according issues.
 
