@@ -49,3 +49,6 @@ Apart from these Shell-to-Mirall initiated messages, there are some messages Mir
    To register, the ownCloud client sends: ```REGISTER_PATH:<folder_root>\n```
 
    To unregister, the ownCloud client sends: ```UNREGISTER_PATH:<folder_root>\n```
+
+### How to debug:
+[Read this](https://github.com/owncloud/client/wiki/Debugging-Overlay-Icons)
