@@ -3,3 +3,4 @@
 * [ETags and File IDs] (wiki/Etags-and-file-ids) - About ETags and File ID's on ownCloud. Must read for all developers.
 * [Capabilites API] (wiki/CapabilitiesAPI) - Server Capabilities
 * [Release Dates](wiki/ReleaseDates) - Client Release Dates
+* Look to the bar on the right ->
