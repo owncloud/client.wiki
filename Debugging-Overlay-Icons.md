@@ -31,6 +31,17 @@ If 5. and 6. are do not exist, start an elevated `cmd.exe` (right click, "Run as
   - Use a different "app to run" than Finder (for example TextEdit) and test that the icons work properly through the application's Open dialog. This allows you to restart the application each time at least.
   - Watch the Console for any error if it still doesn't work. The main break issue when dealing with codesigning is usually the NSConnection::connectionWithRegisteredName call, so put some debug output or a breakpoint in the failure case if you need to investigate further.
 
+## Mac OS X (<10.10 SyncStateFinder version)
+
+1. Disable the FinderSync version in Preferences/Extensions
+1. Build ownCloud on the command line as usual and start the client
+1. `sudo cp -r <build_dir>/shell_integration/MacOSX/Release/SyncStateFinder.osax /Library/ScriptingAdditions/`
+1. Relaunch Finder
+1. If on OS X >= 10.10, tell Finder to load the extension manually, since the client won't trigger this automatically:  
+`osascript <source_dir>/shell_integration/MacOSX/load.scpt`
+
+If you want to debug Finder on OS X >= 10.11, you will need to [disable the System Integrity Protection](http://apple.stackexchange.com/a/208481)
+
 ## Nautilus
 
 tbd
