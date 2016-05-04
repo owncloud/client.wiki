@@ -40,7 +40,7 @@ If 5. and 6. are do not exist, start an elevated `cmd.exe` (right click, "Run as
 1. If on OS X >= 10.10, tell Finder to load the extension manually, since the client won't trigger this automatically:  
 `osascript <source_dir>/shell_integration/MacOSX/load.scpt`
 
-If you want to debug Finder on OS X >= 10.11, you will need to [disable the System Integrity Protection](http://apple.stackexchange.com/a/208481)
+If on OS X >= 10.11 you will need to [disable the System Integrity Protection](http://apple.stackexchange.com/a/208481) to be allowed to send script messages to Finder, or to attach a debugger to any built-in application (e.g. Finder or TextEdit)
 
 ## Nautilus
 
