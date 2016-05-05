@@ -36,7 +36,7 @@ If 5. and 6. are do not exist, start an elevated `cmd.exe` (right click, "Run as
 1. Disable the FinderSync version in Preferences/Extensions
 1. Build ownCloud on the command line as usual and start the client
 1. `sudo cp -r <build_dir>/shell_integration/MacOSX/Release/SyncStateFinder.osax /Library/ScriptingAdditions/`
-1. Relaunch Finder (`killall Finder` on the command line, or Alt-RightClick on Finder dock icon and select `Relaunch`)
+1. Relaunch Finder (`killall Finder` on the command line, or Alt-RightClick on the Finder dock icon and select `Relaunch`)
 1. If on OS X >= 10.10, tell Finder to load the extension manually, since the client won't trigger this automatically:  
 `osascript <source_dir>/shell_integration/MacOSX/load.scpt`
 
