@@ -53,7 +53,7 @@ ownCloud support Desktop
 
 Support for a particular distribution is ended with the release of a new version of the desktop client. Patch releases (where `z` changes in `x.y.z`) will keep compatibility.
 
-## What if thi policy do not fit my needs?
+## What if this policy do not fit my needs?
 
 If your organization requires support for older operating systems than outlined in this policy, we can still make this happen through either of two ways:
 
