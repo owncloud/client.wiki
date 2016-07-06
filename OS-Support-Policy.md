@@ -19,6 +19,8 @@ While the client can still be installed on Windows XP and Windows Vista, those v
 
 Windows 10 developer builds, in particular fast ring updates, have a history of temporarily breaking Client functionality. If you report issues with developer builds, please specify exactly which build you are using.
 
+The support for Windows versions other than Windows 10 will be determined by their official support state by Microsoft. Any end of life declared by Microsoft will end the support by ownCloud, as security can no longer be guaranteed.
+
 ## Mac OS
 
 ownCloud attempts to support at least the three most recent releases of MacOS, knowing that hardware constraints make it impossible to update. The following Versions are supported:
