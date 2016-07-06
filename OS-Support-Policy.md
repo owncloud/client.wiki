@@ -17,7 +17,7 @@ Currently, the following versions of Windows are supported:
 
 While the client can still be installed on Windows XP and Windows Vista, those versions have reached their End of Life and are no longer part of the regular QA cycle. They are currently supported on a best-effort basis and will be dropped completely in the future.
 
-Windows 10 developer builds, in particular fast ring updates, have a history of temporarily breaking Client functionality. If you report issues with developer builds, please specify exactly which release you are using.
+Windows 10 developer builds, in particular fast ring updates, have a history of temporarily breaking Client functionality. If you report issues with developer builds, please specify exactly which build you are using.
 
 ## Mac OS
 
