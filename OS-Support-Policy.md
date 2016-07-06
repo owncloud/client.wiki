@@ -21,6 +21,8 @@ Windows 10 developer builds, in particular fast ring updates, have a history of 
 
 The support for Windows versions other than Windows 10 will be determined by their official support state by Microsoft. Any end of life declared by Microsoft will end the support by ownCloud, as security can no longer be guaranteed.
 
+Microsoft plans for Windows 10 to remain a perpetually upgrading release. For now, all states of Windows 10 will be supported. We will determine if we need to limit this in the future, in accordance with Microsofts policies for Enterprise customers.
+
 ## Mac OS
 
 ownCloud attempts to support at least the three most recent releases of MacOS, knowing that hardware constraints make it impossible to update. The following Versions are supported:
