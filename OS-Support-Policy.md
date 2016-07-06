@@ -27,13 +27,14 @@ Microsoft plans for Windows 10 to remain a perpetually upgrading release. For no
 
 ownCloud attempts to support at least the three most recent releases of MacOS, knowing that hardware constraints make it impossible to update. The following Versions are supported:
 
-* OS X 10.8 Mountain Lion
-* OS X 10.9 Mavericks
+* OS X 10.8 Mountain Lion<sup>1)</sup>
+* OS X 10.9 Mavericks<sup>1)</sup>
 * OS X 10.10 Yosemite
 * OS X 10.11 El Capitan
-* macOS 10.12 Sierra<sup>*)</sup>
+* macOS 10.12 Sierra<sup>2)</sup>
 
-<sup>*) Experimental until no final version has been released</sup>
+<sup>1) Supported on best effort basis.</sup>
+<sup>2) Experimental until no final version has been released</sup>
 
 With the final release of macOS 10.12, support for MacOS 10.8 and 10.9 will be ended, in time of Apple is expected to announce the End of Life for 10.9.
 
