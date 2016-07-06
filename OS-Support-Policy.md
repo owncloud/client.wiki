@@ -52,9 +52,7 @@ Similarly, support for CentOS/RHEL 6 will be dropped after CentOS/RHEL 8 become 
 
 For other distributions, the same principle applies, i.e. we will support the two latest versions. Should a distribution reach its end of life without two new releases available, it will be dropped as well, since we no longer have any guarantee about the safety of the platform.
 
-ownCloud support Desktop
-
-## When is support being ended?
+## When exactly is support being ended?
 
 Support for a particular distribution is ended with the release of a new version of the desktop client. Patch releases (where `z` changes in `x.y.z`) will keep compatibility.
 
