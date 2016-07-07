@@ -40,7 +40,7 @@ With the final release of macOS 10.12, support for MacOS 10.8 and 10.9 will be e
 
 ## Linux
 
-### LTS / Enterprise OS releases (Ubuntu LTS, CentOS, RHEL)
+### Ubuntu LTS
 
 ownCloud Client will be provided and supported the latest and second to latest version of any given version.
 
