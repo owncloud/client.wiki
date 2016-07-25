@@ -37,7 +37,7 @@ Use this as a guide to test releases in the beta phase. All tests should be desc
 </tr>
 <tr>
   <td>Default sync directory</td>
-  <td><tt>%USERPROFILE\ownCloud</tt></td>
+  <td><tt>%USERPROFILE%\ownCloud</tt></td>
   <td><tt>~/ownCloud</tt></td>
   <td><tt>~/ownCloud</tt></td>
 </tr>
