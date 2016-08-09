@@ -48,11 +48,11 @@ Day before Release:
 * [ ] Run smashbox on the final code tag
 * [ ] Inform product management and marketing that we are 1 day out
 
-On Release Day:
-* [ ] Branch off a release branch called <version>-rcX or <version>-betaX
+On Release Day (for final release):
+* [ ] Branch off a release branch called <version>
 * [ ] Double check ```VERSION.cmake```: Check the version number settings and suffix (beta etc.) to be removed. Commit change to release branch only!
 * [ ] Add last updates to Changelog in the client source repository.
-* [ ] Create tar ball (automated by `ownCloud-client-source` jenkins job) and **immediately** sign it.
+* [ ] Create tar ball (automated by `ownCloud-client-source` jenkins job) and **immediately** sign it (asc file).
 * [ ] Copy the source tarball from the daily to the stable dir on download.o.o 
 * [ ] Announce the source tarball on the packaging mailing list packaging@owncloud.org
 * [ ] Build Windows packages
@@ -66,16 +66,17 @@ On Release Day:
   * Windows binary package
   * Mac binary package
   * source tarballs
-* [ ] Re-download Win and Mac builds and check signature. On Mac: Interactive in installer window, for Win use Linux: ```osslsigncode verify ownCloud-version-setup.exe```
-* [ ] Perform smoke test (Install, make sure it does not explode, and check if all version indicators are correct)
-  * If all is good, create a signed tag with build SHAs from the release branch
-* Create an submitrequest to the owncloud.org repository to update the install page and the changelog on owncloud.org
+* [ ] Create a pull request to the owncloud.org repository to update the install page (strings.php) and the changelog on owncloud.org. From now on download packages from the staging webserver.
+* [ ] Re-download Mac builds and check signature. Interactive in installer window
+* [ ] Re-download Win build check signature. From Mac or Linux: ```osslsigncode verify ownCloud-version-setup.exe```
+* [ ] Mac: Perform smoke test (Install, make sure it does not explode, and check if all version indicators are correct)
+* [ ] Win: Perform smoke test (Install, make sure it does not explode, and check if all version indicators are correct)
 * [ ] Update ASCII Changelog on http://download.owncloud.com/download/changelog-client 
 * [ ] Keep the packaging mailinglist packaging@owncloud.org informed and announce the final sources.
 * [ ] Create git signed tag in github client repository using ```git tag -u E94E7B37 tagname```
-* [ ] Update the updater script ```clientupdater.php```
 * [ ] Send out Social (tweet, blog, other)
 * [ ] Send out customer communication (if any)
 * [ ] Inform GCX that the new version is released (gcx@owncloud.com)
 * [ ] Take pride and celebrate!
+* [ ] Days later: Update the updater script ```clientupdater.php```
 ```
