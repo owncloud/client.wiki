@@ -55,6 +55,7 @@ On Release Day (for final release):
 * [ ] Create tar ball (automated by `ownCloud-client-source` jenkins job) and **immediately** sign it (asc file).
 * [ ] Copy the source tarball from the daily to the stable dir on download.o.o 
 * [ ] Announce the source tarball on the packaging mailing list packaging@owncloud.org
+* [ ] Announce on https://central.owncloud.org
 * [ ] Build Windows packages
 * [ ] Build Mac OS X packages
 * [ ] Build Linux packages by running the jenkins job ownCloud-client-linux with proper parameters
