@@ -80,4 +80,5 @@ On Release Day (for final release):
 * [ ] Inform GCX that the new version is released (gcx@owncloud.com)
 * [ ] Take pride and celebrate!
 * [ ] Days later: Update the updater script ```clientupdater.php```
+* [ ] Tell GCX to increment the minimum supported version for enterprise customers
 ```
