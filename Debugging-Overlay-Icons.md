@@ -15,6 +15,8 @@ The installer will install a COM component that holds an Explorer plugin (`Shell
 
 If 5. and 6. are do not exist, start an elevated `cmd.exe` (right click, "Run as Administrator"). and type `regsvr32 C:\ownCloud (x86)\ownCloud\ext\OCOverlays_x64.dll` (on 64 bit Windows) or `regsvr32 C:\ownCloud (x86)\ownCloud\ext\OCOverlays_x86.dll'`(on 32 bit Windows).
 
+***
+
 ## Mac OS X (>=10.10 FinderSync version)
 
 1. Open shell_integration/MacOSX/OwnCloud.xcworkspace
@@ -22,14 +24,26 @@ If 5. and 6. are do not exist, start an elevated `cmd.exe` (right click, "Run as
 1. Press play in XCode and select Finder as the app to run
 1. Make sure that your client is running
 
-### Notes
-1. The OC_SOCKETAPI_TEAM_IDENTIFIER_PREFIX User-Defined build setting of the FinderSyncExt target should match the one set for the client through cmake. By default both are empty, allowing you to load the extension without a Deverloper ID certificate. This however means that you can't mix the official build's client and extension binaries. You have to build both yourself and if you changed it in cmake, you need to change it manually in XCode as the normal build process passes this information through xcodebuild.
-1. Pressing the play button involves registering the built plugin and telling Finder to load it. This however doesn't always work well after running a few times in a row. In case of issue you can try:
+### The default XCode build settings are to be used with a development ownCloud client
+The OC_SOCKETAPI_TEAM_IDENTIFIER_PREFIX User-Defined build setting of the FinderSyncExt target should match the one set for the client through cmake. By default both are empty, allowing you to load the extension without a Deverloper ID certificate. This however means that you can't mix the official build's client and extension binaries. You have to build both yourself and if you changed it in cmake, you need to change it manually in XCode as the normal build process passes this information through xcodebuild.
+
+### If you sometimes don't see overlay icons when running the XCode project
+Pressing the play button involves registering the built plugin and telling Finder to load it. This however doesn't always work well after running a few times in a row. In case of issue you can try:
   - `killall Finder` before pressing play usually helps
   - Make sure that your extension is listed and enabled in the Preferences / Extensions pane.
   - The `pluginkit` command line can be used to force the registration of the extension if you built it outside of XCode. XCode should however already take care of that step. The extension will run in a secondary process, so killing that process can also help if killing Finder wasn't enough.
   - Use a different "app to run" than Finder (for example TextEdit) and test that the icons work properly through the application's Open dialog. This allows you to restart the application each time at least.
   - Watch the Console for any error if it still doesn't work. The main break issue when dealing with codesigning is usually the NSConnection::connectionWithRegisteredName call, so put some debug output or a breakpoint in the failure case if you need to investigate further.
+
+### Enabling overlay icons day-to-day when developing the ownCloud client (no XCode)
+You can't have both the production ownCloud running and a development version at the same time with their respective overlay icons because of the mismatching TEAM_IDENTIFIER and signature, the Finder plugin won't be allowed to connect by the sandbox. A way to have both working is to always develop using the testpilotcloud theme so that the installed FinderSync extension has a different bundle identifier.
+- Configure your client with `-DOEM_THEME_DIR=<client-customer-themes>/testpilotcloud/syncclient -DCMAKE_INSTALL_PREFIX=install`
+- `make`, the FinderSync plugin XCode project will be built with the rest
+- `make install` to make sure that the plug-in is copied in the client's .app bundle (pkd requires this, at least on 10.12). This is just required if you changed something in the plugin, a non-installed client can still be used with it.
+- `pluginkit -a install/testpilotcloud.app/Contents/PlugIns/FinderSyncExt.appex` to add the plugin to the database
+- Make sure it is enabled in System Preferences / Extensions
+
+***
 
 ## Mac OS X (<10.10 SyncStateFinder version)
 
@@ -41,6 +55,8 @@ If 5. and 6. are do not exist, start an elevated `cmd.exe` (right click, "Run as
 `osascript <source_dir>/shell_integration/MacOSX/load.scpt`
 
 If on OS X >= 10.11 you will need to [disable the System Integrity Protection](http://apple.stackexchange.com/a/208481) to be allowed to send script messages to Finder, or to attach a debugger to any built-in application (e.g. Finder or TextEdit)
+
+***
 
 ## Nautilus
 
