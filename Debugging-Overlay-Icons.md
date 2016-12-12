@@ -29,11 +29,12 @@ The OC_SOCKETAPI_TEAM_IDENTIFIER_PREFIX User-Defined build setting of the Finder
 
 ### If you sometimes don't see overlay icons when running the XCode project
 Pressing the play button involves registering the built plugin and telling Finder to load it. This however doesn't always work well after running a few times in a row. In case of issue you can try:
-  - `killall Finder` before pressing play usually helps
+  - Option-Right-Click on Finder and select `Relaunch` before pressing play usually helps
   - Make sure that your extension is listed and enabled in the Preferences / Extensions pane.
-  - The `pluginkit` command line can be used to force the registration of the extension if you built it outside of XCode. XCode should however already take care of that step. The extension will run in a secondary process, so killing that process can also help if killing Finder wasn't enough.
+  - The `pluginkit` command line can be used to force the registration of the extension if you built it outside of XCode. XCode should however already take care of that step. The extension will run in a `ownCloud Extensions` secondary process, so killing that process can also help if killing Finder wasn't enough.
   - Use a different "app to run" than Finder (for example TextEdit) and test that the icons work properly through the application's Open dialog. This allows you to restart the application each time at least.
   - Watch the Console for any error if it still doesn't work. The main break issue when dealing with codesigning is usually the NSConnection::connectionWithRegisteredName call, so put some debug output or a breakpoint in the failure case if you need to investigate further.
+  - On macOS Sierra activate private log to make sure you expose all `<private>` redacted logs: `sudo log config --mode "private_data:on"`
 
 ### Enabling overlay icons day-to-day when developing the ownCloud client (no XCode)
 You can't have both the production ownCloud running and a development version at the same time with their respective overlay icons because of the mismatching TEAM_IDENTIFIER and signature, the Finder plugin won't be allowed to connect by the sandbox. A way to have both working is to always develop using the testpilotcloud theme so that the installed FinderSync extension has a different bundle identifier.
