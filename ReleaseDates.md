@@ -3,6 +3,9 @@ Release Dates for the Desktop Client
 
 * ownCloud Desktop Client Changelog https://owncloud.org/changelog/desktop/ 
 
+* ownCloud Client Release 2.3.0 (2017)
+ * Planned for January/February 2017
+
 * ownCloud Client Release 2.2.0 (2016)
   * Release Dates:
 
