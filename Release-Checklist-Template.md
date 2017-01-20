@@ -81,4 +81,5 @@ On Release Day (for final release):
 * [ ] Take pride and celebrate!
 * [ ] Days later: Update the updater script ```clientupdater.php```
 * [ ] Tell GCX to increment the minimum supported version for enterprise customers
+* [ ] Check if minimum.supported.desktop.version (https://github.com/owncloud/core/blob/master/config/config.sample.php#L1152) needs to be updated in server
 ```
