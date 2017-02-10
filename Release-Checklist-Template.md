@@ -32,7 +32,7 @@ For all Betas and RCs:
 * [ ] Update the owncloud.org webpage, section testing, by providing a pull request to the https://github.com/owncloud/owncloud.org github repository.
 * [ ] Inform community mailinglists devel@owncloud.org and testpilots@owncloud.org and packaging@owncloud.org
 * [ ] Announce on https://central.owncloud.org
-* [ ] Create a signed tag using ```git tag -u E94E7B37 tagname```
+* [ ] Create a signed tag using ```git tag -u E94E7B37 tagname``` (https://github.com/owncloud/enterprise/wiki/Desktop-Signing-Knowledge)
 * [ ] Check crash reporter
 
 For first Beta of a Major or Minor release:
@@ -53,7 +53,7 @@ On Release Day (for final release):
 * [ ] Branch off a release branch called <version>
 * [ ] Double check ```VERSION.cmake```: Check the version number settings and suffix (beta etc.) to be removed. Commit change to release branch only!
 * [ ] Add last updates to Changelog in the client source repository.
-* [ ] Create tar ball (automated by `ownCloud-client-source` jenkins job) and **immediately** sign it (asc file).
+* [ ] Create tar ball (automated by `ownCloud-client-source` jenkins job) and **immediately** sign it (asc file). (https://github.com/owncloud/enterprise/wiki/Desktop-Signing-Knowledge)
 * [ ] Copy the source tarball from the daily to the stable dir on download.o.o 
 * [ ] Announce the source tarball on the packaging mailing list packaging@owncloud.org
 * [ ] Announce on https://central.owncloud.org
