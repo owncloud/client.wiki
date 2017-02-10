@@ -31,7 +31,7 @@ For all Betas and RCs:
 * [ ] Copy builds from ```daily``` to ```testing``` on download.owncloud.com, double check the download links.
 * [ ] Update the owncloud.org webpage, section testing, by providing a pull request to the https://github.com/owncloud/owncloud.org github repository.
 * [ ] Inform community mailinglists devel@owncloud.org and testpilots@owncloud.org and packaging@owncloud.org
-* [ ] Inform internal mailinglist release-coordination@owncloud.com
+* [ ] Announce on https://central.owncloud.org
 * [ ] Create a signed tag using ```git tag -u E94E7B37 tagname```
 * [ ] Check crash reporter
 
