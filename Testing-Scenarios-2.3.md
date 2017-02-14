@@ -4,7 +4,7 @@ Obviously, older feature should be tested too: [Desktop client Testing Scenarios
 
 Check that for server >= 9.1, the login dialog and the wizard (everywhere a password is needed) show a link to get an app password. And this link should work and point to the location [**to create the app password**](https://github.com/owncloud/core/issues/24768). No matter if we were logged in or not in the browser already.
 
-## Share Dialog
+## Share Dialog `mailto:` option
 
 #### Issue [#3261](https://github.com/owncloud/client/pull/3261)
 
