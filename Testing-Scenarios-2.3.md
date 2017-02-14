@@ -12,8 +12,7 @@ Check the mail link button on the share dialog
 
 ## Backup restore options
 
-#### Issue [#5109](https://github.com/owncloud/client/issues/5109)
-#### Issue [#5260](https://github.com/owncloud/client/issues/5260)
+#### Issue [#5109](https://github.com/owncloud/client/issues/5109) & Issue [#5260](https://github.com/owncloud/client/issues/5260)
 
 When the data-finger print is changed, all the files that were changed are backup'ed in a conflict file
 
@@ -62,7 +61,9 @@ When the connection wizard is closed with no accounts set, there's a time trigge
 
 #### Issue [#4007](https://github.com/owncloud/client/issues/4007)
 
-Check if the whole operative 
+Check if the whole operative is correct and the endpoints 
+
+> Interesting scenario: add account on an older (<9.0) server and upgrade to a newer version that switches the WebDAV endpoint. 
 
 ## Sync scheduling
 
