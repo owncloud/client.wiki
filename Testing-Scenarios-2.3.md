@@ -104,13 +104,11 @@ The issue was that all shibboleth accounts used the same keychain/credentialstor
 
 Also, following the previous; the cookies for each account should be in different `CookiesX.db` file. 
 
-<!--
-
 ## HTTP Redirections 
 
-#### Issue [#2791](https://github.com/owncloud/client/issues/2791)
+#### Pull Request [#4905](https://github.com/owncloud/client/pull/4905)
 
--->
+Now every redirection is followed on the client (except loops of >10 jumps and protocol downgrades: `https->http`) this should fix problems with e.g. [multi-tenancy](https://github.com/owncloud/administration/tree/master/redirectServer) installations.
 
 ## Remove all cookies when logging out
 
