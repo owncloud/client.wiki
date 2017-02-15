@@ -49,7 +49,7 @@ Multiple editions to a read-only file (conflicts) are translated into multiple c
 
 #### Issue [#2158](https://github.com/owncloud/client/issues/2158)
 
-Forces a sync check in a local sync folder; as: `Pause` + `Unapuse` sync does. 
+Forces a sync check in a local sync folder; as: `Pause` + `Resume` sync does. 
 
 ### `New account...`
 
@@ -119,5 +119,5 @@ This issue caused the client to keep cookies containing still valid session toke
 Note: check if this works together with [#5490](https://github.com/owncloud/client/pull/5490)
 
 ## Overlay improvements:
-* https://github.com/owncloud/client/issues/5361
-* https://github.com/owncloud/client/issues/4797
+#### Issue [5361](https://github.com/owncloud/client/issues/5361): Large number of files to sync freezes the application when sending the status to Finder
+#### Issue [4797](https://github.com/owncloud/client/issues/4797): Don't rely on hierarchical `SyncFileItems` to propagate OK statuses to parent folders during sync
