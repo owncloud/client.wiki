@@ -55,6 +55,9 @@ Use this as a guide to test releases in the beta phase. All tests should be desc
 * Check if self-signed certificates are being accepted
 
 ## Syncing
+### Local Sync Folder permissions
+* When creating a local folder either by following the "new account" or the "new folder sync connection" wizard, the permissions on the folder should be `700: rwx------` to avoid different users seeing the contents of those. 
+* When using an existing folder, regardless of the resolution strategy picked in the wizard or the previous permissions of the folder, resulting permissions should also match `700`.
 
 ### User stop syncing
 (By pausing or logging out)
