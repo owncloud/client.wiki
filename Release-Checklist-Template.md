@@ -1,3 +1,10 @@
+
+***
+
+# This page is outdated, please edit in https://github.com/owncloud/client/tree/master/.github
+
+***
+
 Copy below text into a task and tick the items:
 
 ```
