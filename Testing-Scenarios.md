@@ -192,8 +192,8 @@ Repeat the tests above, but also with the url changing.
 * Add a new account from the wizard with an OAuth 
 * Log in / Log out situation
 * Test possible error conditions:
- * The user does not enter login for a timeout of 5 minutes: The wizard (or the setting dialog) should show an error and it should be possible to retry
- * After the login is successful, if there is an error getting the access token (30 second timeout, or the server reject or client id/ secret password), the wizard or setting dialog should show an error and it should be possible to retry.
+   * The user does not enter login for a timeout of 5 minutes: The wizard (or the setting dialog) should show an error and it should be possible to retry
+   * After the login is successful, if there is an error getting the access token (30 second timeout, or the server reject or client id/ secret password), the wizard or setting dialog should show an error and it should be possible to retry.
 * When the access_token times out (usually after one hour), it should be automatically refreshed using the refresh_token. All should go smooth even if it happens in the middle of a sync.
 * Restart the client: The refresh_token should have been stored on the key chain and the connection should be set up automatically. (Unless the user logged out manually).
 
