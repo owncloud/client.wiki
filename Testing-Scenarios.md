@@ -189,13 +189,14 @@ Repeat the tests above, but also with the url changing.
 
 ### OAuth2  (client 2.4)
 
-* Add a new account from the wizard with an OAuth 
+* Add a new account from the wizard with an OAuth2 enabled server.
 * Log in / Log out situation
 * Test possible error conditions:
    * The user does not enter login for a timeout of 5 minutes: The wizard (or the setting dialog) should show an error and it should be possible to retry
    * After the login is successful, if there is an error getting the access token (30 second timeout, or the server reject or client id/ secret password), the wizard or setting dialog should show an error and it should be possible to retry.
 * When the access_token times out (usually after one hour), it should be automatically refreshed using the refresh_token. All should go smooth even if it happens in the middle of a sync.
 * Restart the client: The refresh_token should have been stored on the key chain and the connection should be set up automatically. (Unless the user logged out manually).
+* Test that if the OAuth2 app is enabled or disabled on the server while an account is already configured, the client should automatically fallback to the right authentication method for the next connection.
 
 ## Multiples folders
 * Add multiples folder : Check that they sync properly
