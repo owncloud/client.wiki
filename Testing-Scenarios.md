@@ -190,6 +190,7 @@ Repeat the tests above, but also with the url changing.
 ### OAuth2  (client 2.4)
 
 * Add a new account from the wizard with an OAuth2 enabled server.
+   * One should not be able to go "back" once the login is done
 * Log in / Log out situation
 * Test possible error conditions:
    * The user does not enter login for a timeout of 5 minutes: The wizard (or the setting dialog) should show an error and it should be possible to retry
