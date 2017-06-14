@@ -192,6 +192,8 @@ Repeat the tests above, but also with the url changing.
 * Add a new account from the wizard with an OAuth2 enabled server.
    * One should not be able to go "back" once the login is done
 * Log in / Log out situation
+   * No token should be kept after log out.
+   * Login with a different user should not be allowed
 * Test possible error conditions:
    * The user does not enter login for a timeout of 5 minutes: The wizard (or the setting dialog) should show an error and it should be possible to retry
    * After the login is successful, if there is an error getting the access token (30 second timeout, or the server reject or client id/ secret password or if the code is invalid), the wizard or setting dialog should show an error and it should be possible to retry.  This can also be tested by going to the redirect url in another tab. [http://localhost:xxxx/?code=invalid]
