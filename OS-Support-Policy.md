@@ -1,6 +1,7 @@
 ## State of this document
 
-This document is a proposal. Its subject to discussions within the community.
+This document is not maintained at the moment. Please check ownCloud docs for the latest information:
+https://doc.owncloud.org/server/latest/admin_manual/installation/system_requirements.html#desktop
 
 ## Scope of this document
 
