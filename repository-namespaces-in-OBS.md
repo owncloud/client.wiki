@@ -1,12 +1,20 @@
 ## Existing
 
+
 * isv:ownCloud:desktop                  -> any released version
 * isv:ownCloud:community:testing        -> any beta/rc version, before it is released in isv:ownCloud:desktop
 * isv:ownCloud:community:nightly        -> head of github master branch
 * isv:ownCloud:desktop:client-2.3.0
 * isv:ownCloud:desktop:client-2.2.4     -> selected frozen projects copies for testing updates
 
+* isv:ownCloud:testpilot
+* isv:ownCloud:testpilot:nightly
+* isv:ownCloud:testpilot:testing
+
+
 ## Suggestion JW 2017-07-11
+
+Each of the following projects hosts both, owncloud-client and testpilotcloud-client packages:
 
 * isv:ownCloud:desktop:2.3              -> maintenance branch for 2.3.x releases
 * isv:ownCloud:desktop:2.3:testing      -> testing branch for maintenance 2.3.x (if needed)
