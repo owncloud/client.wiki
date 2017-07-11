@@ -8,13 +8,11 @@
 
 ## Suggestion JW 2017-07-11
 
-* isv:ownCloud:desktop:2.2              -> maintenance branch for 2.2.x releases
-* isv:ownCloud:desktop:2.2:testing      -> testing branch for maintenance 2.2.x (if needed)
-* isv:ownCloud:desktop:2.2:nightly      -> head of 2.2 branch.
-
 * isv:ownCloud:desktop:2.3              -> maintenance branch for 2.3.x releases
 * isv:ownCloud:desktop:2.3:testing      -> testing branch for maintenance 2.3.x (if needed)
 * isv:ownCloud:desktop:2.3:nightly      -> head of 2.3 branch.
+
+(if needed, 2.2 too for upgdate testing...? )
 
 * isv:ownCloud:desktop:2.4:nightly      -> head of 2.4 branch (as soon as it exists)
 
