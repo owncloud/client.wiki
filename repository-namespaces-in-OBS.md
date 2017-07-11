@@ -23,12 +23,13 @@ Each of the following projects hosts both, owncloud-client and testpilotcloud-cl
 (if needed, 2.2 too for upgdate testing...? )
 
 * isv:ownCloud:desktop:2.4:nightly      -> head of 2.4 branch (as soon as it exists)
+* isv:ownCloud:desktop:2.4:*            -> same ... (as soon as exists)
 
 * isv:ownCloud:desktop:master:nightly   -> head of master branch (or just isv:ownCloud:desktop:master)
 
-* isv:ownCloud:desktop:nightly          -> rolling link to latest nightly (2.3 as of writing)
-* isv:ownCloud:desktop:testing          -> rolling link to latest testing (2.3 as of writing)
-* isv:ownCloud:desktop                  -> rolling link to latest released branch (2.3 as of writing)
+* isv:ownCloud:desktop:nightly          -> rolling link to current released branch head (2.3 as of writing)
+* isv:ownCloud:desktop:testing          -> rolling link to current testing (2.3 as of writing)
+* isv:ownCloud:desktop                  -> rolling link to current released branch (2.3 as of writing)
 
 
 
