@@ -1,6 +1,5 @@
 ## Existing
 
-
 * isv:ownCloud:desktop                  -> any released version
 * isv:ownCloud:community:testing        -> any beta/rc version, before it is released in isv:ownCloud:desktop
 * isv:ownCloud:community:nightly        -> head of github master branch
