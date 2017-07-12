@@ -37,9 +37,12 @@ Each of the following projects hosts both, owncloud-client and testpilotcloud-cl
 
 Reduce the number of repositories. In the future maintaining versioned repos. (with X.Y.Z) would be awesome and huge step forward - but I believe maintaining "alias" (don't really know if openSUSE OBS allows alias per se) for the repos is also handy. 
 
-* isv:ownCloud:desktop:stable           -> latest stable client released (currently 2.3.2)
-* isv:ownCloud:desktop:beta             -> 2.3.3-betaX candidate to deliver to community for testing 
-* isv:ownCloud:desktop:nightly          -> current master branch (2.4/edge) 
+| Repository                  | Containing                                               |
+|-----------------------------|----------------------------------------------------------|
+|isv:ownCloud:desktop:stable  |latest stable client released (currently 2.3.2)           |
+|isv:ownCloud:desktop:beta    |2.3.3-betaX candidate to deliver to community for testing |
+|isv:ownCloud:desktop:nightly |current master branch (2.4/edge)                          |
+
 
 
 
