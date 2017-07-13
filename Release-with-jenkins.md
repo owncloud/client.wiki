@@ -1,12 +1,24 @@
 ## Overview
 
-https://jenkins.int.owncloud.com/view/client/ has the jobs for building clients.
-The entry point is the 'official-client-trigger' job. It prepares a source tar ball and feeds it to the three builders for Windows, Mac and Linux.
+The internal jenkins has jobs for building Windows, Mac, and Linux clients. These can be triggered manually but also trigger each night. 
 
-## Parameters
+Well known public download locations for Windows and Mac binaries are
 
-## Download locations
+* https://download.owncloud.com/desktop/nightly
+* https://download.owncloud.com/desktop/testing
 
-Depending on the parameters, different download locations are chosen. In any case, the builder jobs for Windows and Mac will archive what they build as artifacts within Jenkins. E.g. https://jenkins.int.owncloud.com/view/client/job/official-client-win32/lastSuccessfulBuild/artifact/ - The Linux builder archives a complete download repository including all linux platforms when the build is a private build. Linux Download repositories for public builds are hosted at the openSUSE Build service:
+Linux binaries are offered in several openSUSE buildservice projects
+
+* https://build.opensuse.org/package/show/isv:ownCloud:desktop:edge/owncloud-client
+* https://build.opensuse.org/package/show/isv:ownCloud:desktop:nightly/owncloud-client
+* https://build.opensuse.org/package/show/isv:ownCloud:desktop:testing/owncloud-client
+* https://build.opensuse.org/package/show/isv:ownCloud:desktop/owncloud-client
+
+* https://build.opensuse.org/package/show/isv:ownCloud:testpilot:edge/testpilotcloud-client
+* https://build.opensuse.org/package/show/isv:ownCloud:testpilot:nightly/testpilotcloud-client
+* https://build.opensuse.org/package/show/isv:ownCloud:testpilot:testing/testpilotcloud-client
+* https://build.opensuse.org/package/show/isv:ownCloud:testpilot/testpilotcloud-client
+
+Packages built with the internal ownCloud buildservice are prepared via jenkins, and are documented internally.
 
 
