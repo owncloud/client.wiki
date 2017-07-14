@@ -45,4 +45,20 @@ Reduce the number of repositories. In the future maintaining versioned repos. (w
 
 
 
+## Suggestion jw 2017-07-14
+
+A minimalistic change is probably what we need for releaseing 2.3.3 -- AFAIK we want to
+
+* keep exising names so that we don't introduce breaking changes.
+* provide nightlies for both the current release branch and master.
+
+| Repository                  | Containing                                               |
+|-----------------------------|----------------------------------------------------------|
+|isv:ownCloud:desktop         |latest stable client released (currently 2.3.2)           |
+|isv:ownCloud:desktop:testing |2.3.3-betaX candidate to deliver to community for testing |
+|isv:ownCloud:desktop:testing |current release branch (2.3/HEAD)                         |
+|isv:ownCloud:desktop:edge    |current master branch (2.4/edge)                          |
+
+This suggestion is meant as a preliminary solution for providing all needed nightlies. It is implemented by the current build scripts in https://gitea.int.owncloud.com/jenkins/private and in sync with the documentation at https://github.com/owncloud/enterprise/wiki/Client-release-with-jenkins WIP.
+
 
