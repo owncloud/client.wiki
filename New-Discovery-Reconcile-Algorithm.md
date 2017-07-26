@@ -32,7 +32,7 @@ For every directory:
   
 ### Pseudocode:
 
-```
+```c++
 fn process_path(string directory_name, bool etag_has_changed) {
     // If the etag was changed, do a PROPFIND to get the list of files. 
     // Otherwise get them from the database.
