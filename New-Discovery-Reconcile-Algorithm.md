@@ -85,11 +85,18 @@ fn process_path(string directory_name, bool etag_has_changed) {
     }
 }
 
+// Check if we should download or upload the file, handle conflicts, ....
 fn process_sync(auto localEntry, auto remoteEntry) {
     if (!check_permission_and_other_tweak(localEntry, remoteEntry))
        return;
     propagate(localEntry, remoteEntry);
 }
+
+// Do the delete after the sync. 
+// Note: we still need to recurse as well within the deleted directory to make sure
+// there is no files to restore.  Or ignored files that blocks the delete
+fn process_delete_later(string fileName);
+
 
 ```
 
