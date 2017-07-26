@@ -20,7 +20,18 @@ Some things we notice: is that this `SyncEngine::treewalkFile` function is doing
 
 Merge discovery and reconcile in one function.
 
-Pseudocode:
+For every directory:
+* Query the server if the etag has not changed
+* Query the FS for file in that directory
+* Also get fiels from the DB
+* Compare the sets of file
+  * NEW files: check if they are renamed then propagate the file (or the rename)
+  * CHANGED files: propagate it now.
+  * DELETED files: schedule a sync at the end of the sync  (maybe it is renamed, so we need to keep it)
+  * NOTHING: don't do anything
+* Recurse if it is a directory.
+  
+### Pseudocode:
 
 ```
 fn process_path(string directory_name, bool etag_has_changed) {
