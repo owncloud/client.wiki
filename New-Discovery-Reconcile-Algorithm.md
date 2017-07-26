@@ -23,13 +23,12 @@ Merge discovery and reconcile in one function.
 For every directory:
 * Query the server if the etag has not changed
 * Query the FS for file in that directory
-* Also get fiels from the DB
-* Compare the sets of file
+* Compare the sets of file vs. DB
   * NEW files: check if they are renamed then propagate the file (or the rename)
   * CHANGED files: propagate it now.
-  * DELETED files: schedule a sync at the end of the sync  (maybe it is renamed, so we need to keep it)
+  * DELETED files: schedule a propagation at the end of the sync  (maybe it is renamed, so we need to keep it)
   * NOTHING: don't do anything
-* Recurse if it is a directory.
+* Recurse if it is a directory (after its MkcolJob or MoveJob finished).
   
 ### Pseudocode:
 
@@ -97,6 +96,3 @@ fn process_sync(auto localEntry, auto remoteEntry) {
 The idea is to do all step at once. and proceed directory by directory, recursively.
 
 Later, we can only go in the directory that were changed according to the file system watcher.  We don't need to go at all into directory we know have not changed.
-
-Note that we should actually not recurse like in the pseudo code, but only when the corresponding propagator job for that directory is finished.
-
