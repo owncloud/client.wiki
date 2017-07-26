@@ -35,7 +35,11 @@ For every directory:
 
 ```
 fn process_path(string directory_name, bool etag_has_changed) {
-    set server_entries = etag_has_changed ? do_propfind(directory_name) : get_from_db(directory_name);
+    // If the etag was changed, do a PROPFIND to get the list of files. 
+    // Otherwise get them from the database.
+    set server_entries = etag_has_changed ? do_propfind(directory_name) 
+                                          : get_from_db(directory_name);
+    // Iterate over local files in this directory
     for(auto fileEntry : QDirIterator(directory_name)) {
         auto instruction = compare_with_db(fileEntry);
         if (instruction == NEW) {
