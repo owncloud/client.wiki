@@ -105,3 +105,5 @@ The idea is to do all step at once. and proceed directory by directory, recursiv
 Later, we can only go in the directory that were changed according to the file system watcher.  We don't need to go at all into directory we know have not changed.
 
 TODO: Figure how to do UPDATE_METADATA when childs are propagated to the remote
+
+TODO: Find out how to parallelize this to not have the one-remote-PROPFIND-at-a-time issue like with the current codebase.
