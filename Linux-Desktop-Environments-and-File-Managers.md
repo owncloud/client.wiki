@@ -18,6 +18,6 @@
 | openSUSE Leap 42.2      | T: ✔ / O: ✘ / R: ✘ (default) |                              |             |            |
 | openSUSE Leap 42.3      |                              |                              |             |            |
 
-`T:` (Tray icon)
-`O:` (Overlay icon in file manager)
-`R:` (Right-click menu in file manager)
+`T:` (Tray icon)  
+`O:` (Overlay icon in file manager)  
+`R:` (Right-click menu in file manager)  
