@@ -1,5 +1,6 @@
 Release Dates for the Desktop Client
 
+## This page is outdated
 
 * ownCloud Desktop Client Changelog https://owncloud.org/changelog/desktop/ 
 
