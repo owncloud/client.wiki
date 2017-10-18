@@ -1,3 +1,6 @@
+## This page is outdated. For Linux the packages from owncloud.org now ship with a Qt 5.6.2 (in a separate rpm/deb but as dependency). We're also trying to think if AppImage makes sense
+
+
 After having found a fix for bug https://github.com/owncloud/client/issues/2425 we're in the situation that we need a patch on top of Qt to get this serious issue fixed for the users. 
 
 The problem is that the list of distributions that we want to support mostly still ship Qt4 in the default installation, see https://github.com/owncloud/client/issues/2558. And even if they ship Qt5, they do not have the patch that is needed to fix https://github.com/owncloud/client/issues/2425 
