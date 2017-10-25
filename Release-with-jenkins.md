@@ -10,7 +10,7 @@ Well known public download locations for Windows and Mac binaries are
 Linux binaries are respresented in the above locations by `*.linux-repo.html` files linking to respective repositories below.
 Linux binaries are offered in several openSUSE buildservice projects. the table below shows the project names.
 
-### Nightly Builds
+### Nightly Builds (Linux)
 
 [isv:ownCloud:desktop:daily](https://build.opensuse.org/project/subprojects/isv:ownCloud:desktop:daily) contains subprojects named after github branches. Currently `2.3`, `2.4`, and `master` are refreshed each day. Builds from other branches can be manually triggered, or added to the configuration of the official-client-nightly job.
 
@@ -33,13 +33,13 @@ which mirror the contents of 2.4 (-> nightly) and master (-> edge) respectively.
 
 
 
-### Beta Versions and Release Candidates
+### Beta Versions and Release Candidates (Linux)
 
 * [isv:ownCloud:community:testing](https://build.opensuse.org/package/show/isv:ownCloud:community:testing/owncloud-client)
 * [isv:ownCloud:testpilot:testing](https://build.opensuse.org/package/show/isv:ownCloud:testpilot:testing/testpilotcloud-client)
 
 
-### Released Versions
+### Released Versions (Linux)
 
 * [isv:ownCloud:testpilot](https://build.opensuse.org/package/show/isv:ownCloud:testpilot/testpilotcloud-client)
 * [isv:ownCloud:desktop](https://build.opensuse.org/package/show/isv:ownCloud:desktop/owncloud-client)
