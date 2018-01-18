@@ -1,6 +1,6 @@
 ## Overview
 
-The internal jenkins has jobs for building Windows, Mac, and Linux clients. These can be triggered manually but also trigger each night. Internally we often see them named 'nightly' -- public repositories are called 'daily'.
+The internal jenkins has jobs for building Windows, Mac, and Linux clients. These can be triggered manually but also trigger each morning.
 
 Well known public download locations for Windows and Mac binaries are
 
@@ -8,17 +8,15 @@ Well known public download locations for Windows and Mac binaries are
 * [download.owncloud.com/desktop/testing](https://download.owncloud.com/desktop/testing/?C=M;O=D)
 
 Linux binaries are respresented in the above locations by `*.linux-repo.html` files linking to respective repositories below.
-Linux binaries are offered in several openSUSE buildservice projects. the table below shows the project names.
+Linux binaries are offered in several openSUSE buildservice projects, the table below shows the project names.
 
-### Nightly Builds (Linux)
+### Daily Builds (Linux)
 
 [isv:ownCloud:desktop:daily](https://build.opensuse.org/project/subprojects/isv:ownCloud:desktop:daily) contains subprojects named after github branches. Currently `2.3`, `2.4`, and `master` are refreshed each day. Builds from other branches can be manually triggered, or added to the configuration of the official-client-nightly job.
 
-* [isv:ownCloud:desktop:daily:2.3](https://build.opensuse.org/package/show/isv:ownCloud:desktop:daily:2.3/owncloud-client)
 * [isv:ownCloud:desktop:daily:2.4](https://build.opensuse.org/package/show/isv:ownCloud:desktop:daily:2.4/owncloud-client)
 * [isv:ownCloud:desktop:daily:master](https://build.opensuse.org/package/show/isv:ownCloud:desktop:daily:master/owncloud-client)
 
-* [isv:ownCloud:testpilot:daily:2.3](https://build.opensuse.org/package/show/isv:ownCloud:testpilot:daily:2.3/owncloud-client)
 * [isv:ownCloud:testpilot:daily:2.4](https://build.opensuse.org/package/show/isv:ownCloud:testpilot:daily:2.4/owncloud-client)
 * [isv:ownCloud:testpilot:daily:master](https://build.opensuse.org/package/show/isv:ownCloud:testpilot:daily:master/owncloud-client)
 
