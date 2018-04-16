@@ -25,3 +25,6 @@ Here are some notes and issues we stumbled upon during the exploratory sessions 
 ## Provisioning options and scenarios 
 
 ## Uninstalling the msi client 
+
+- User is still prompted with the "Reboot to get the Shell Extensions working" dialog when uninstalling the client
+- Apparently the item from the start menu is not removed, causing multiple "missing DLL" errors on next OS startup 
