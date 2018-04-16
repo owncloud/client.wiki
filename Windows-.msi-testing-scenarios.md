@@ -22,6 +22,9 @@ Here are some notes and issues we stumbled upon during the exploratory sessions 
 
 - We've noticed some discrepancies in terms of the shortcut naming (i.e. old "ownCloud testpilot edition" vs. new "testpilotcloud")
 - Icon quality seems rather pixelated, Domme thinks it has to do with the icon being taken from the `.exe` rather than the `.ico` itself. 
+- Investigate the (double) size on disk of the branded client
+
+![](https://i.imgur.com/pYuNiE4.png)
 
 ## Provisioning options and scenarios 
 
