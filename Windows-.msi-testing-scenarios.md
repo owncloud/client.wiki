@@ -12,6 +12,7 @@ Here are some notes and issues we stumbled upon during the exploratory sessions 
 - Currently it seems the default "installation" option is not enough in some circumstances: 
     - Difference between 32 and 64bit architectures: the shell extensions seem not to be fully installable - Does not matter if they are not selected from the installation wizard. 
     - Registering the cloud provider integration: https://github.com/owncloud/client/pull/6113 needs additional write/change actions on the Windows Registry. 
+    - Additional version no. referenced everywhere on the system - i.e. `2.5.0.0` instead of `2.5.0`
 
 ###  Upgrade path from NSIS 
 
@@ -27,4 +28,4 @@ Here are some notes and issues we stumbled upon during the exploratory sessions 
 ## Uninstalling the msi client 
 
 - User is still prompted with the "Reboot to get the Shell Extensions working" dialog when uninstalling the client
-- Apparently the item from the start menu is not removed, causing multiple "missing DLL" errors on next OS startup 
+- Apparently, in some cases, the item from the start menu is not removed, causing multiple "missing DLL" errors on next OS startup  (`.exe` is also preserved after running the uninstaller)
