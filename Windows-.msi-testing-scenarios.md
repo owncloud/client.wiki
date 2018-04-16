@@ -9,6 +9,9 @@ Here are some notes and issues we stumbled upon during the exploratory sessions 
 ## Basic installation path
 
 - The installer display default placeholder (e.g. `[1]`) values instead of the real paths, progress, etc. they should hold. 
+
+![](https://imgur.com/w4pPggp.gif)
+
 - Currently it seems the default "installation" option is not enough in some circumstances: 
     - Difference between 32 and 64bit architectures: the shell extensions seem not to be fully installable - Does not matter if they are not selected from the installation wizard. 
     - Registering the cloud provider integration: https://github.com/owncloud/client/pull/6113 needs additional write/change actions on the Windows Registry. (c.f. https://github.com/owncloud/client/pull/6113/files)
