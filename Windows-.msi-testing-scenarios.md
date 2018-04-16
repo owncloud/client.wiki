@@ -11,7 +11,7 @@ Here are some notes and issues we stumbled upon during the exploratory sessions 
 - The installer display default placeholder (e.g. `[1]`) values instead of the real paths, progress, etc. they should hold. 
 - Currently it seems the default "installation" option is not enough in some circumstances: 
     - Difference between 32 and 64bit architectures: the shell extensions seem not to be fully installable - Does not matter if they are not selected from the installation wizard. 
-    - Registering the cloud provider integration: https://github.com/owncloud/client/pull/6113 needs additional write/change actions on the Windows Registry. 
+    - Registering the cloud provider integration: https://github.com/owncloud/client/pull/6113 needs additional write/change actions on the Windows Registry. (c.f. https://github.com/owncloud/client/pull/6113/files)
     - Additional version no. referenced everywhere on the system - i.e. `2.5.0.0` instead of `2.5.0`
 
 ###  Upgrade path from NSIS 
