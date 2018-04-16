@@ -2,10 +2,26 @@
 
 * Documentation: https://github.com/owncloud/client/blob/msi-doc/doc/installing.rst#customizing-the-windows-installation 
 
+## Some considerations: 
+
+Here are some notes and issues we stumbled upon during the exploratory sessions with @dschmidt. 
+
 ## Basic installation path
 
-## Provisioning options and scenarios 
+- The installer display default placeholder (e.g. `[1]`) values instead of the real paths, progress, etc. they should hold. 
+- Currently it seems the default "installation" option is not enough in some circumstances: 
+    - Difference between 32 and 64bit architectures: the shell extensions seem not to be fully installable - Does not matter if they are not selected from the installation wizard. 
+    - Registering the cloud provider integration: https://github.com/owncloud/client/pull/6113 needs additional write/change actions on the Windows Registry. 
 
-## Upgrade path from NSIS 
+###  Upgrade path from NSIS 
+
+- We had to run the installer twice; first as "install" then as "change" to get the folders recreated (seems like the first run removed the old `Program Files/ownCloud` location and the next one was the one unpacking the installer contents). 
+
+### Branding options 
+
+- We've noticed some discrepancies in terms of the shortcut naming (i.e. old "ownCloud testpilot edition" vs. new "testpilotcloud")
+- Icon quality seems rather pixelated, Domme thinks it has to do with the icon being taken from the `.exe` rather than the `.ico` itself. 
+
+## Provisioning options and scenarios 
 
 ## Uninstalling the msi client 
