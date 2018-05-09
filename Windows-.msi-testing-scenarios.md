@@ -13,9 +13,9 @@ Here are some notes and issues we stumbled upon during the exploratory sessions 
 ![](https://imgur.com/w4pPggp.gif)
 
 - Currently it seems the default "installation" option is not enough in some circumstances: 
-    - Difference between 32 and 64bit architectures: the shell extensions seem not to be fully installable - Does not matter if they are not selected from the installation wizard. 
-    - Registering the cloud provider integration: https://github.com/owncloud/client/pull/6113 needs additional write/change actions on the Windows Registry. (c.f. https://github.com/owncloud/client/pull/6113/files)
-    - Additional version no. referenced everywhere on the system - i.e. `2.5.0.0` instead of `2.5.0`
+    - Difference between 32 and 64bit architectures: the shell extensions seem not to be fully installable - Does not matter if they are not selected from the installation wizard. _=> Selection should make a difference will investigate. This issue does only occur on Win 7 without updates tho, as checked with @michaelstingl we will document the issue but not fix it._
+    - Registering the cloud provider integration: https://github.com/owncloud/client/pull/6113 needs additional write/change actions on the Windows Registry. (c.f. https://github.com/owncloud/client/pull/6113/files) =_> already fixed inside the client_
+    - Additional version no. referenced everywhere on the system - i.e. `2.5.0.0` instead of `2.5.0` _=> worse: proper version suffix is lost, like branch or git commit info_
 
 ###  Upgrade path from NSIS 
 
@@ -23,9 +23,9 @@ Here are some notes and issues we stumbled upon during the exploratory sessions 
 
 ### Branding options 
 
-- We've noticed some discrepancies in terms of the shortcut naming (i.e. old "ownCloud testpilot edition" vs. new "testpilotcloud")
-- Icon quality seems rather pixelated, Domme thinks it has to do with the icon being taken from the `.exe` rather than the `.ico` itself. 
-- Investigate the (double) size on disk of the branded client
+- We've noticed some discrepancies in terms of the shortcut naming (i.e. old "ownCloud testpilot edition" vs. new "testpilotcloud") _=> fixed._
+- Icon quality seems rather pixelated, Domme thinks it has to do with the icon being taken from the `.exe` rather than the `.ico` itself. _=> was not the issue. Once https://github.com/owncloud/client/pull/6511 is merged, we can even have hires icons._
+- Investigate the (double) size on disk of the branded client _=> cannot reproduce_
 
 ![](https://i.imgur.com/pYuNiE4.png)
 
