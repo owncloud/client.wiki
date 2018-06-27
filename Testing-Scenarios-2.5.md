@@ -10,6 +10,7 @@
 * Raise error if DAV properties are missing (#6317)
 * Refresh folders on Problem sync (#6337)
 * OAuth2: Refresh the token even if the credentials weren't ready (#6583)
+* Auto Updater: Drop down menu to switch update channels
 
 ## UI / Design
 
@@ -41,8 +42,6 @@
 * Add persistent auto-logdir option (#6442)
 * .owncloudsynclog: Persist X-Request-ID for correlation with server (#6420)
 * Use the <s:message> from the reply in the error message (#6459)
-
-* Auto Updater: Drop down menu to switch update channels
 
 ## Experimental Features
 
