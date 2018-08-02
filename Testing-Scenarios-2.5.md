@@ -1,3 +1,37 @@
+# New Features overview
+
+* Local discovery: Speed up by skipping directories without changes reported by the file system watcher.
+
+* Windows Only: Cloud Provider Integration: Add sync folders to Explorer's navigation pane (#5295)
+
+* Experimental option to create virtual files and download contents on demand
+  - Enabled only if the experimental feature are available from the config file
+  - There is a new checkbox in the folder wizard and in the account wizard to enable the feature
+  - Only place holder files are created. But double clicking on them from the explorer enables them to be downloaded.  There is also an option from the shell menu to download them.
+
+* Changed the conflict files handling
+  - The naming of conflict files has changed
+  - Experimental option to upload the conflict files
+  - Deal with conflict hapenning when one files become a directory, but the file was actually changed. (#6312)
+  - The systemtray is now showing the conflicts #6277)
+  - Some other UI changes regarding the conflicts (new documentation links)
+ 
+* Changes to the share dialog
+  - The sharing entries are grayed out in the menu if the file is not on the server
+  - But if it is, we can open the share dialog, even if the file is still syncing (#4608)
+  - Opening the share dialogs and other no longer hide the settings window, but the share dialog should still be on top. (#6185)
+  - The share menu was rewritten on all platform, to be created dynamically.
+  - The options are now different. They must do what they claim they do.
+
+* Account Wizard
+  - Changed the design of the "advanced page", there is now more radio buttons
+  - Errors are displayed differently and are morre accurate
+ 
+...
+(More in the changelog)
+
+# Detailled list
+
 ## Client Logic
 
 * ConnectionValidator: 
