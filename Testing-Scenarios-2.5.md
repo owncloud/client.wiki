@@ -1,8 +1,9 @@
 # New Features overview
 
 * Local discovery: Speed up by skipping directories without changes reported by the file system watcher.
+ - This is a change with big impact: It can speed up the local discovery crazily. Maybe we should have a blog about it.
 
-* Windows Only: Cloud Provider Integration: Add sync folders to Explorer's navigation pane (#5295)
+* Windows 10(+) Only: Cloud Provider Integration: Add sync folders to Explorer's navigation pane (#5295)
 
 * Experimental option to create virtual files and download contents on demand
   - Enabled only if the experimental feature are available from the config file
@@ -15,22 +16,32 @@
   - Deal with conflict hapenning when one files become a directory, but the file was actually changed. (#6312)
   - The systemtray is now showing the conflicts #6277)
   - Some other UI changes regarding the conflicts (new documentation links)
+  - Change conflict file naming scheme: add user name
+  - Deal with file/folder conflicts (#6312)
+  - Upload conflict files (#4557)
  
 * Changes to the share dialog
   - The sharing entries are grayed out in the menu if the file is not on the server
   - But if it is, we can open the share dialog, even if the file is still syncing (#4608)
   - Opening the share dialogs and other no longer hide the settings window, but the share dialog should still be on top. (#6185)
-  - The share menu was rewritten on all platform, to be created dynamically.
+  - The share menu in the file managers was rewritten on all platform, to be created dynamically.
   - The options are now different. They must do what they claim they do.
 
 * Account Wizard
   - Changed the design of the "advanced page", there is now more radio buttons
   - Errors are displayed differently and are morre accurate
- 
-...
-(More in the changelog)
 
-# Detailled list
+* OAuth2
+  - Is considered quite stable now
+ 
+* HTTP2
+  - With the new Qt version we also get HTTP2 support. This is shown in the SSL-button (lock button in accout tab).
+
+...
+
+
+# Detailed list
+(More in the [changelog](https://github.com/owncloud/client/releases/tag/v2.5.0-beta1))
 
 ## Client Logic
 
@@ -77,25 +88,15 @@
 * .owncloudsynclog: Persist X-Request-ID for correlation with server (#6420)
 * Use the <s:message> from the reply in the error message (#6459)
 
-## Experimental Features
 
-* Create virtual files and download contents on demand ("placeholders")
-* Conflicts:
-    * Change conflict file naming scheme: add user name
-    * Deal with file/folder conflicts (#6312)
-    * Upload conflict files (#4557)
+## Other Platform-specific
 
-## Platform-specific
+* We switched to Qt 5.10.1 everywhere. This means there should be improvements regarding HighDPI, but there could also be glitches.
 
 ### Windows:
 
 * Fixed MSVC build and compiler bugs
-* Cloud Provider Integration: Add sync folders to Explorer's navigation pane (#5295)
 * Update Overlay Icon naming
-
-### macOS
-
-* macOS: Unload the Finder extension on exit (#5382, #3819)
 
 ### Linux
 
