@@ -13,7 +13,7 @@ The installer will install a COM component that holds an Explorer plugin (`Shell
 5. Open `regedit.exe`, check `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\ShellIconOverlayIdentifiers`. It should contain entries starting in `  OC` (such as ` OCError`, ` OCErrorShared`, ` OCOK` or `OCOKShared` all with spaces in front).
 6. Check for keys `{0960F090-F328-48A3-B746-276B1E3C3722}` through `{0960F097-F328-48A3-B746-276B1E3C3722}` in `HKEY_LOCAL_MACHINE\SOFTWARE\Classes\CLSID\`.
 
-If 5. and 6. do not exist, start an elevated `cmd.exe` (right click, "Run as Administrator"). and type `regsvr32 "C:\Program Files (x86)\ownCloud\shellext\OCOverlays_x64.dll"` (on 64 bit Windows) or `regsvr32 "C:\Program Files (x86)\ownCloud\shellext\OCOverlays_x86.dll"'`(on 32 bit Windows).
+If 5. and 6. do not exist, start an elevated `cmd.exe` (right click, "Run as Administrator"). and type `regsvr32 "C:\Program Files (x86)\ownCloud\shellext_x64\OCOverlays.dll"` (on 64 bit Windows) or `regsvr32 "C:\Program Files (x86)\ownCloud\shellext\OCOverlays_x86.dll"'`(on 32 bit Windows).
 
 If you have several software products installed which use overlay icons, you might be running into the issue that Windows is using only the first 15, here is a description how to change the order and fix this:
 https://www.garethjmsaunders.co.uk/2015/03/22/managing-overlay-icons-for-dropbox-and-tortoisesvn-and-tortoisegit/
