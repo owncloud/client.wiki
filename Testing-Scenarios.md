@@ -12,7 +12,7 @@ For individual client releases, there are more specific test plans:
 * ownCloud Client 2.3: [2.3 Testplan](https://github.com/owncloud/client/wiki/Testing-Scenarios-2.3)
 * ownCloud Client 2.4: [2.4 Testplan](https://github.com/owncloud/client/wiki/Testing-Scenarios-2.4)
 * ownCloud Client 2.5: [2.5 Testplan](https://github.com/owncloud/client/wiki/Testing-Scenarios-2.5)
-* [2.5.2 Testplan](https://cloud.owncloud.com/index.php/s/Aws6TGySyRs12ks)
+* [2.5.2 Testplan & Results](https://cloud.owncloud.com/index.php/s/Aws6TGySyRs12ks)
 
 Add _manual_ test here to this page that are
 * critical for the applications basic functionality
