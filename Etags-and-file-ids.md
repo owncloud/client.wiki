@@ -9,7 +9,7 @@ As a result for a user there are never two files with the same ETag existing. (U
 
 ## ETag Change
 
-ETags only change if the content or metadata of an individual file changes. ETag of a directory changes if a file somewhere underneath the directory changes, that means that every change of a file somewhere in the tree propagates up to the root directory and changes the ETag of every parent directory. That includes the ETag of the root directory.
+ETags only change if the content or metadata of an individual file changes. ETag of a directory changes if a file or file metadata somewhere underneath the directory changes, that means that every change of a file somewhere in the tree propagates up to the root directory and changes the ETag of every parent directory. That includes the ETag of the root directory.
 
 The ETag of the file does not change if the file is moved on the server. However, the directories it is moved from and to (and all their parent directories) change their ETag.
 
