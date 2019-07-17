@@ -23,7 +23,7 @@ The ETag of a shared file is equal to the ETag of the file of the original owner
 
 This implies that the server has to prevent users from doing loop sharing. That means that user Tom shares a directory with two users Betty and John. Now these both decide to share the folder with Carl. So the same shared folder would appear twice on Carls data set. That **must not** happen.
 
-##File IDs
+## File IDs
 
 The purpose of file ID is to make it possible for the clients to detect server side moves. A File ID is a meta data of each file and directory maintained by the server and exposed through WebDAV properties.
 
