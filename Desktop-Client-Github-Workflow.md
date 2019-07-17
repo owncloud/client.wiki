@@ -1,6 +1,6 @@
 This article will explain the git workflow and branching model we use to develop the ownCloud Desktop Client.
-Development happens in Github at http://github.com/owncloud/mirall.
-Mirall is the original name of the project that inspired for the start of the ownCloud Client, and was kept as a working name.
+Development happens in Github at https://github.com/owncloud/client.
+Mirall is the original name of the project that inspired for the start of the ownCloud Client.
 
 ## Master Development
 
