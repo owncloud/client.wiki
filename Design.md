@@ -1,17 +1,15 @@
+**This document is not up to date, but still somewhat applicable. Prefer in-source documentation where possible.**
+
 ## Account and State Handling
 
-The key is the `Account` class, which represents an account. Currently, only a single account is possible, but the class was designed such that there could easily be more. The main account is held by the the `AccountManager` class, which again is designed to hold multiple accounts in the future. It's main features are:
+The key is the `Account` class, which represents an account. The accounts are held by the the `AccountManager` class. It's main features are:
 
 * Saving and restoring itself from config file
 * Holding the current state
 * Holding the current URL
 * Holding the credentials (currently: HTTP Basic, Shibboleth, Dummy)
-* Holding a `MirallAccessManager` instance (with convenience methods to create `QNetworkReply`s.
+* Holding a `QNetworkAccessManager` instance (with convenience methods to create `QNetworkReply`s.
 * Access the current quota info
-
-In the future, some of these functions could further be divided into separate classes.
-
-*Note:* The `Account` constructor expects an `SSLErrorHandler`. This is because it creates and holds a `MirallAccessManager` that could throw SSL errors.
 
 ### State handling
 
@@ -26,5 +24,3 @@ The classes that contribute to state changes are:
 ## Network Jobs
 
 Network Jobs are based on the `AbstractNetworkJob` class, which provides convenience functions. They require an `Account` object.
-
-## SyncEngine
