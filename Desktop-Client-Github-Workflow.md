@@ -1,26 +1,53 @@
 This article will explain the git workflow and branching model we use to develop the ownCloud Desktop Client.
-Development happens in Github at https://github.com/owncloud/client.
-Mirall is the original name of the project that inspired for the start of the ownCloud Client.
 
-## Master Development
+## Active branches
 
-Regular development usually happens in the master branch. For larger features, feature branches based and rebased on master are created to develop in. Once a feature has matured the feature branch is merged into master.
+- `master`: active development branch
+- `2.6`: bugfix branch (will become 2.6.0)
+- `2.5`: bugfix branch (will become 2.5.5)
+
+## Branch explanation
+
+Branch names:
+- `master`
+
+  The main "active development branch"
+
+- minor release branch (`1.8`, `2.6`, ...)
+
+  Can be a "active development branch" or a "bugfix branch".
+  Usually created with the first beta.
+
+- patch release branch (`2.5.4`, `1.8.2`, ...)
+
+  Used by release manager in preparation for a release.
+  Deleted once signed tag was created.
+
+- other branches
+
+There are two kinds of branches:
+- Active development branches
+
+  This is where new features and enhancements are developed.
+  All changes that are not bugfixes should target these branches.
+
+  Usually only `master` is in this category.
+  Sometimes a minor release branch is created early and is also an active development branch.
+
+- Bugfix branches
+
+  These should receive only important or low-risk bugfixes.
+
+## Merges
+Upwards merges are done occasionally. That means if `2.5` and `2.6` are active bugfix branches then `2.5` will be merged into `2.6` and `2.6` will be merged into `master`.
+
+The reason that we're not cherry-picking fixes from `master` into release branches is that some automated tooling (transifex) needs to target the release branch and will add commits there.
 
 ## Releases
-When we are heading towards releases, a release branch is created. That happens usually with the release of the first beta and also means a harder feature freeze. Release branches are created for major releases only, i.e. 1.6 and 1.7, not for 1.6.1, 1.6.2.
+When we are heading towards releases, a minor release branch is created from `master`. That happens usually with the release of the first beta and also means a harder feature freeze (the branch becomes a bugfix branch).
 
-The minor releases are tags in the release branch. Git tags are created for every release (also betas) and should be used to specify the version to build in Jenkins.
-
-The closer we get to a release the more work happens in the release branch. That makes it necessary to merge the release branch into master regularly.
+The patch releases are tags in the release branch. Git tags are created for every release (also betas) and should be used to specify the version to build in Jenkins.
 
 ## Reviews
 
-We do not have a formal review process by now. But every member of the desktop team is expected to review every commit that is going in, especially in the release branches.
-
-For bigger changes or things that might require discussion it is advisable to use the Github pull request mechanism to get stuff into master.
-
-## Testing
-
-Testing should happen especially in the release branch. Once a release branch is created, it will be clear which high level features are subject of the release. Testing will concentrate on these. The Github milestones also help to identify bugs and features relevant for the release.
-
-Bug fixes are marked with label "Ready To Test" in the bug tracker if they should be reviewed by QA. QA closes the issues and removes the "Ready to Test" label once testing was done with a positive result. Next to a release, all bug fixes must be tested in the release branch.
+Use the Github pull request mechanism.
