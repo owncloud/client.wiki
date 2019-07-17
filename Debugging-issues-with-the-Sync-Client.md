@@ -1,33 +1,6 @@
 ## Collecting Client logs
 
-All the available logging options are described in the ["Advanced Usage"](https://doc.owncloud.org/desktop/latest/advancedusage.html#options) section of the client logs. The basic options to provide us with insightful, debugging logs are: 
-
-* `--logwindow` - will display the following scrollable "Log Output" window. From there they can be copied, searched and saved. 
-* `--logfile <filename>` - will dump those logs on a text file on `<filename>`. 
-
-![ownCloud client log output](https://imgur.com/qAk0SY8.png)
-
-### Notes
-
-There are some platform-specific details worth mentioning at this point. 
-
-#### macOS: 
-
-In case you're using macOS, you can manually add a couple of aliases pointing to ownCloud's absolute path to simplify the use of these commands from the CLI: 
-
-```
-owncloud=/Applications/owncloud.app/Contents/MacOS/owncloud
-owncloudcmd=/Applications/owncloud.app/Contents/MacOS/owncloudcmd
-```
-
-#### Windows
-
-- You can launch the `--logwindow` at any time by pressing `F12` on your keyboard. 
-- To include any of the above options on client launch, you can explicitly write the flags down the "Target" textbox of the desktop shortcut: 
-
-<p align="center">
-  <img src="https://imgur.com/wgEQmjG.png"/>
-</p>
+See https://doc.owncloud.org/desktop/troubleshooting.html#log-files
 
 ## Network debugging
 
