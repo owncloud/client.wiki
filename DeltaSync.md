@@ -1,7 +1,7 @@
 Delta Sync
 ========
 
-There is expiremental support for "Delta Sync" in OwnCloud Desktop Client 2.6.0.
+There is expiremental support for "Delta Sync" in ownCloud Desktop Client 2.6.0.
 Delta sync means that for some cases uploads and downloads don't need to transfer the complete file.
 Instead, if the new file is sufficiently similar to the old file, only the file changes are transfered.
 
