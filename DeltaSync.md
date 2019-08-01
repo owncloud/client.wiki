@@ -10,7 +10,7 @@ Requirements
 ---------------
 
 - ownCloud Desktop Client 2.6.0 or later
-- ownCloud Server version >= 11, or maybe 10.X with this backport: https://github.com/owncloud/core/pull/35011
+- ownCloud Server version >= 11
 - In the desktop client, general settings, experimental section, enable the "Delta-Synchronization" feature.
 
 If no delta sync is happening but you think the requirments are met, look for "[zsync disabled]" in the log file.
