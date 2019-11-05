@@ -6,7 +6,7 @@ A tech-preview mode for native files-on-demand support was introduced in ownClou
 This integration uses the Microsoft Windows cloud files API and as such behaves similarly to Microsoft OneDrive and other cloud sync engines based on the same interface.
 
 It is implemented via "virtual" or "placeholder" files (vfs).
-See https://github.com/owncloud/client/wiki/Vfs for details on virtual files.
+See https://github.com/owncloud/client/wiki/Virtual-Files for details on virtual files.
 
 Requirements
 ------------
