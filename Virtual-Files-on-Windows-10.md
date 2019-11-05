@@ -1,7 +1,7 @@
 Virtual files on Windows 10
 ===========================
 
-An experimental mode for native files-on-demand support was introduced in ownCloud Client 2.6.0.
+A tech-preview mode for native files-on-demand support was introduced in ownCloud Client 2.6.0.
 
 This integration uses the Microsoft Windows cloud files API and as such behaves similarly to Microsoft OneDrive and other cloud sync engines based on the same interface.
 
